@@ -1,152 +1,191 @@
-﻿# Feature Overview
+# Feature Overview
 
-![DevConsole](https://img.shields.io/badge/DevConsole-Professional%20Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Tools-53-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
+![DevConsole](https://img.shields.io/badge/DevConsole-Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Utilities-58-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
 
-## Platform Scope
+**Main URL:** https://www.devconsole.org
+**Last verified:** December 12, 2026
 
-- **Main URL:** https://www.devconsole.org
-- **Primary tabs:** Home, Dev Tools, Coder AI, API Testing, DB Query Builder, One-Time Secrets, Blogs
-- **Catalog coverage in this doc:** 53 tool links (51 utility entries + 2 core Dev Tools tabs)
+## Home
 
-## High-Priority Features
+- Search all tools, or paste a value (JWT, JSON, timestamp, date, color, UUID, cron, SQL, HTML, XML, URL, Base64 or cURL) and press Enter to open the matching tool
+- Popular tools, recently used tools and favorites
 
-### Coder AI
+## API Tester
 
-- **Tab:** https://www.devconsole.org?tab=coder-ai
-- Chat-based coding assistant
-- Save/load history, regenerate/edit prompts, export chat to Markdown/JSON
-- Code block highlighting with copy/run actions for supported languages
+https://www.devconsole.org?tab=api-testing
 
-### API Tester
+- REST and GraphQL requests
+- Authentication: Bearer, Basic or API key
+- Query parameters, headers, cookies and several body types
+- Environment variables with `{{NAME}}` placeholders
+- Saved requests in collections
+- Response tests (status, time, body, header, JSON field) and performance mode
+- Import from Postman, cURL or OpenAPI; export as a Postman collection
+- Code snippets in JavaScript, Node.js, Python, cURL, PHP, Java, Go, C# and Ruby
+- Optional CORS proxy, **on by default** (see [Privacy](../README.md#privacy))
 
-- **Tab:** https://www.devconsole.org?tab=api-testing
-- REST + GraphQL testing
-- Auth methods: Bearer, Basic, API key
-- Headers/query/cookies/body modes, env variables, assertions/tests, performance mode
-- Import: Postman/cURL/OpenAPI
-- Generate snippets in JavaScript, Node, Python, cURL, PHP, Java, Go, C#, Ruby
+## Coder AI
 
-### One-Time Secrets
+https://www.devconsole.org?tab=coder-ai
 
-- **Tab:** https://www.devconsole.org?tab=one-time-secrets
-- Create secure secret links intended for single-view sharing
-- Fast flow for temporary credentials and sensitive text handoff
+- Chat for code, debugging and ideas, with starter prompts
+- Conversation history with search
+- Stop, retry, regenerate and edit messages
+- Highlighted code blocks with a copy button
+- Export a conversation as Markdown or JSON
 
-## Security Badge References (Home Page)
+## Database Query Builder
 
-- **Rated A+ by SSL Labs:** https://www.ssllabs.com/ssltest/analyze.html?d=www.devconsole.org&latest
-- **Rated A by UpGuard:** https://www.upguard.com/instant-security-score/report?c=https%3A%2F%2Fwww.devconsole.org%2F
-- **SecurityHeaders link in home badges:** https://securityheaders.com/?q=https%3A%2F%2Fwww.devconsole.org
+https://www.devconsole.org?tab=code-data
 
-## Tool Catalog by Category (53 Links)
+- Builders for SQL, MongoDB, Redis, Cassandra and Elasticsearch
+- Highlighted output next to the form
+- Export code in JavaScript, Python, PHP, Java or Go
+- Query conversion, batch operations and CSV import
 
-Includes 51 utility tools plus 2 core Dev Tools modules (Text Compare and Documentation Tools).
+## One-Time Secrets
 
-### Security (9)
+https://www.devconsole.org?tab=one-time-secrets
 
-| # | Tool | Link |
-|---|---|---|
-| 1 | AES Encryption | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=aes) |
-| 2 | Basic Auth Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=auth) |
-| 3 | Certificate Decoder | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=certificate) |
-| 4 | Hash Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=hash) |
-| 5 | JWT Decoder | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=jwt-decoder) |
-| 6 | JWT Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=jwt-generator) |
-| 7 | OAuth 2.0 Tester | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=oauth-tester) |
-| 8 | Password Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=password-generator) |
-| 9 | Password Strength Meter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=password-strength) |
+- The secret is encrypted in your browser with AES-256-GCM before it is sent
+- The decryption key is in the link's `#` part, so the server stores only ciphertext
+- The recipient clicks to reveal it, so link previews do not use it up
+- It is deleted after one view
+- A built-in password generator
+
+Send the **complete** link. Without the part after `#`, the secret cannot be decrypted.
+
+## Text Compare and Docs
+
+- **Smart Text and JSON Compare:** https://www.devconsole.org?tab=dev-tools&subtab=compare
+- **Documentation Tools:** https://www.devconsole.org?tab=dev-tools&subtab=documentation
+  - OpenAPI / Swagger viewer
+  - API documentation generator with Markdown and HTML download
+
+## Blogs
+
+https://www.devconsole.org?tab=blogs
+
+- Search and read posts
+- Write posts in a Markdown editor with a toolbar, shortcuts, focus mode, and Write, Split or Preview views
+- Drafts save automatically in your browser
+
+## Tool catalog (60 links)
+
+58 utilities plus Text Compare and Documentation Tools (listed above).
+
+[Security](#security-10) · [Formatters](#formatters-5) · [Converters](#converters-10) · [Encoders](#encoders-3) · [Generators](#generators-6) · [Text Tools](#text-tools-6) · [Development](#development-7) · [Design](#design-5) · [Data Tools](#data-tools-5) · [Validators](#validators-1)
+
+### Security (10)
+
+| Tool | What it does |
+|---|---|
+| [AES Encryption](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=aes) | Encrypt and decrypt text with AES |
+| [Basic Auth Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=auth) | Generate Basic Auth headers |
+| [Certificate Decoder](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=certificate) | Decode SSL/TLS certificates |
+| [Hash Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=hash) | Generate MD5, SHA-1, SHA-256, SHA-512 hashes |
+| [JWT Decoder](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=jwt-decoder) | Decode and inspect JSON Web Tokens |
+| [JWT Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=jwt-generator) | Generate signed JSON Web Tokens |
+| [OAuth 2.0 Tester](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=oauth-tester) | Test OAuth 2.0 flows and authorization |
+| [Password Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=password-generator) | Generate secure random passwords |
+| [Password Strength Meter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=password-strength) | Analyze password strength and security |
+| [Text Redactor](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=text-redactor) | Mask emails, keys, tokens and PII in logs before sharing |
 
 ### Formatters (5)
 
-| # | Tool | Link |
-|---|---|---|
-| 10 | GraphQL Formatter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=graphql-formatter) |
-| 11 | HTML Formatter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=html-formatter) |
-| 12 | JSON Formatter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=json) |
-| 13 | SQL Formatter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=sql) |
-| 14 | XML Formatter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=xml-formatter) |
-
-### Data Tools (5)
-
-| # | Tool | Link |
-|---|---|---|
-| 15 | CSV/JSON/XML Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=format-converter) |
-| 16 | Data Cleaner | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=data-cleaner) |
-| 17 | Data Profiler | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=data-profiler) |
-| 18 | Data Table Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=data-table-generator) |
-| 19 | Schema Designer | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=schema-designer) |
+| Tool | What it does |
+|---|---|
+| [GraphQL Formatter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=graphql-formatter) | Format and minify GraphQL queries |
+| [HTML Formatter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=html-formatter) | Format, minify and preview HTML code |
+| [JSON Formatter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=json) | Format and validate JSON data |
+| [SQL Formatter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=sql) | Format and beautify SQL queries |
+| [XML Formatter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=xml-formatter) | Format and validate XML with tree view |
 
 ### Converters (10)
 
-| # | Tool | Link |
-|---|---|---|
-| 20 | Binary/Text Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=binary) |
-| 21 | Color Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=color) |
-| 22 | CSV <-> JSON Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=csv-json) |
-| 23 | File Size Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=file-size) |
-| 24 | Hex/ASCII Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=hex-ascii) |
-| 25 | Image Compressor | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=image-compressor) |
-| 26 | Image to Base64 | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=image-base64) |
-| 27 | Number Base Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=number-base) |
-| 28 | Timestamp Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=timestamp) |
-| 29 | YAML Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=yaml) |
+| Tool | What it does |
+|---|---|
+| [Binary/Text Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=binary) | Convert between Binary and Text |
+| [Color Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=color) | Convert between HEX, RGB, HSL color formats |
+| [CSV ↔ JSON Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=csv-json) | Convert between CSV and JSON formats |
+| [File Size Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=file-size) | Convert between bytes, KB, MB, GB, TB |
+| [Hex/ASCII Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=hex-ascii) | Convert between Hex and ASCII |
+| [Image Compressor](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=image-compressor) | Compress images with quality control |
+| [Image to Base64](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=image-base64) | Convert images to Base64 strings |
+| [Number Base Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=number-base) | Convert between decimal, binary, octal, hex |
+| [Timestamp Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=timestamp) | Convert between timestamps and dates |
+| [YAML Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=yaml) | Convert between YAML and JSON |
 
 ### Encoders (3)
 
-| # | Tool | Link |
-|---|---|---|
-| 30 | Base64 Tool | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=base64) |
-| 31 | HTML Entity Tool | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=html-entity) |
-| 32 | URL Tool | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=url) |
+| Tool | What it does |
+|---|---|
+| [Base64 Tool](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=base64) | Encode and decode Base64 strings |
+| [HTML Entity Tool](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=html-entity) | Encode and decode HTML entities |
+| [URL Tool](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=url) | Encode and decode URLs |
 
 ### Generators (6)
 
-| # | Tool | Link |
-|---|---|---|
-| 33 | Email Template Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=email-template) |
-| 34 | Lorem Ipsum Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=lorem-ipsum) |
-| 35 | Mock Data Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=mock-data) |
-| 36 | QR Code Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=qr) |
-| 37 | Slug Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=slug) |
-| 38 | UUID Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=uuid) |
+| Tool | What it does |
+|---|---|
+| [Email Template Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=email-template) | Create HTML email templates visually |
+| [Lorem Ipsum Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=lorem-ipsum) | Generate placeholder text for designs |
+| [Mock Data Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=mock-data) | Generate fake data for testing |
+| [QR Code Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=qr) | Generate QR codes from text |
+| [Slug Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=slug) | Generate URL-friendly slugs |
+| [UUID Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=uuid) | Generate unique identifiers |
 
-### Text Tools (5)
+### Text Tools (6)
 
-| # | Tool | Link |
-|---|---|---|
-| 39 | Case Converter | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=case) |
-| 40 | Diff Viewer | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=diff-viewer) |
-| 41 | Duplicate Remover | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=duplicate) |
-| 42 | Markdown Editor | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=markdown-editor) |
-| 43 | Text Statistics | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=text-stats) |
+| Tool | What it does |
+|---|---|
+| [Case Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=case) | Convert text case formats |
+| [Diff Viewer](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=diff-viewer) | Compare text with side-by-side diff view |
+| [Duplicate Remover](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=duplicate) | Remove duplicate lines from text |
+| [Line Tools](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=line-tools) | Sort, dedupe, clean, reverse, number lines and extract URLs or emails |
+| [Markdown Editor](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=markdown-editor) | Edit Markdown with live preview |
+| [Text Statistics](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=text-stats) | Analyze text and get detailed statistics |
 
 ### Development (7)
 
-| # | Tool | Link |
-|---|---|---|
-| 44 | .gitignore Generator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=gitignore) |
-| 45 | Code Minifier | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=minifier) |
-| 46 | Code Playground | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=playground) |
-| 47 | Cron Parser | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=cron) |
-| 48 | cURL Builder | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=curl) |
-| 49 | HTTP Headers Analyzer | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=http-headers) |
-| 50 | Regex Tester | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=regex) |
+| Tool | What it does |
+|---|---|
+| [.gitignore Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=gitignore) | Generate .gitignore files for projects |
+| [Code Minifier](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=minifier) | Minify HTML, CSS, and JavaScript |
+| [Code Playground](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=playground) | JavaScript REPL with console output |
+| [Cron Parser](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=cron) | Parse and explain cron expressions |
+| [cURL Builder](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=curl) | Build cURL commands easily |
+| [HTTP Headers Analyzer](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=http-headers) | Analyze and explain HTTP headers |
+| [Regex Tester](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=regex) | Test regular expressions |
+
+### Design (5)
+
+| Tool | What it does |
+|---|---|
+| [Border Radius Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=border-radius) | Set each corner visually and copy the CSS |
+| [Box Shadow Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=shadow-generator) | Layered CSS box-shadows with presets and live preview |
+| [Color Palette Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=palette-generator) | Shades, tints and harmonies, exported as CSS, Tailwind or JSON |
+| [Contrast Checker](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=contrast-checker) | WCAG contrast ratio with AA/AAA checks and auto-fix |
+| [CSS Gradient Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=gradient-generator) | Build linear, radial and conic gradients with live CSS |
+
+### Data Tools (5)
+
+| Tool | What it does |
+|---|---|
+| [CSV/JSON/XML Converter](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=format-converter) | Convert between data formats with preview |
+| [Data Cleaner](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=data-cleaner) | Clean and normalize data with various options |
+| [Data Profiler](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=data-profiler) | Analyze and get statistics about datasets |
+| [Data Table Generator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=data-table-generator) | Generate tables in Markdown, HTML, or CSV |
+| [Schema Designer](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=schema-designer) | Design database schemas visually |
 
 ### Validators (1)
 
-| # | Tool | Link |
-|---|---|---|
-| 51 | Email Validator | [Open](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=email) |
+| Tool | What it does |
+|---|---|
+| [Email Validator](https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=email) | Validate email addresses |
 
-### Core Dev Tools Modules (2)
+## Ecosystem apps
 
-| # | Tool | Link |
-|---|---|---|
-| 52 | Smart Text Compare | [Open](https://www.devconsole.org?tab=dev-tools&subtab=compare) |
-| 53 | Documentation Tools | [Open](https://www.devconsole.org?tab=dev-tools&subtab=documentation) |
-
-## Ecosystem Apps Menu Links
-
+- **Security Scanner:** https://secscan.devconsole.org/
 - **AI DevConsole:** https://ai.devconsole.org/
 - **WebBuilder DevConsole:** https://builder.devconsole.org/
-
