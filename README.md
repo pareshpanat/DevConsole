@@ -2,45 +2,38 @@
 
 ![Status](https://img.shields.io/badge/Status-Live-success) ![Tools](https://img.shields.io/badge/Utilities-58-2563eb) ![Site](https://img.shields.io/badge/Web-www.devconsole.org-0ea5e9)
 
-DevConsole is a free, browser-based developer workspace: 58 utilities, an AI coding assistant, an API tester, a database query builder and one-time secret sharing. No sign-up needed.
+DevConsole is a free developer workspace that runs in your browser: 58 utilities, an AI coding assistant, an API tester, a database query builder and one-time secret sharing. No sign-up.
 
 **Live app:** https://www.devconsole.org
 
-## Highlights
+## What do you want to do?
 
-- **58 utilities** in 10 categories, including design tools for CSS, color and contrast
-- **Paste to detect:** paste a JWT, JSON, timestamp, SQL or cURL command on the home page and open the right tool with it filled in
-- **API Tester** for REST and GraphQL, with authentication, environment variables, tests, performance mode and code snippets
-- **Coder AI** chat for coding help, with conversation history and export
-- **Query Builder** for SQL, MongoDB, Redis, Cassandra and Elasticsearch
-- **One-Time Secrets**, encrypted in your browser and deleted after one view
-- **Docs tools:** OpenAPI viewer and API documentation generator
-- **Blogs** with a Markdown post editor and live preview
+| I want to… | Start here | Guide |
+|---|---|---|
+| Format or check JSON, SQL, XML, HTML or GraphQL | [JSON Formatter](https://www.devconsole.org/tools/json-formatter) | [Formatters](docs/tools/formatters.md) |
+| Read a JWT and check its signature | [JWT Decoder](https://www.devconsole.org/tools/jwt-decoder) | [Security tools](docs/tools/security.md) |
+| Convert between JSON, CSV, YAML and XML | [JSON to CSV](https://www.devconsole.org/tools/json-to-csv) | [Converters](docs/tools/converters.md) |
+| Call a REST or GraphQL API | [API Tester](https://www.devconsole.org/api-testing) | [API Tester](docs/api-tester.md) |
+| Send someone a password safely | [One-Time Secrets](https://www.devconsole.org/one-time-secrets) | [One-Time Secrets](docs/one-time-secrets.md) |
+| Get help with code | [Coder AI](https://www.devconsole.org/coder-ai) | [Coder AI](docs/coder-ai.md) |
+| Build a database query | [Query Builder](https://www.devconsole.org/query-builder) | [Query Builder](docs/query-builder.md) |
+| Publish a technical post | [Blogs](https://www.devconsole.org/blogs) | [Blogs](docs/blogs.md) |
+
+**Quick tip:** you don't have to pick a tool first. Paste a token, some JSON, a timestamp or a cURL command into the search box on the home page and press Enter. More in [Getting started](docs/getting-started.md).
 
 ## Documentation
 
-- [Docs Hub](docs/index.md)
-- [Feature Overview](docs/features.md)
-- [Menus and Navigation](docs/menus-and-navigation.md)
+- [Docs hub](docs/index.md): every guide in one place
+- [Getting started](docs/getting-started.md)
+- [Tool reference](docs/tools/README.md): all 58 utilities, how they behave and their limits
+- [FAQ and troubleshooting](docs/faq.md)
+- [Privacy and data](docs/privacy.md)
 
-## Privacy
+## Privacy in short
 
-The utility tools (formatters, encoders, generators, converters and so on) process your input in your browser. Some features need the network:
+The utility tools (formatters, encoders, generators, converters and so on) process your input in your browser. Coder AI, the API Tester, the OAuth tester, the OpenAPI viewer, one-time secrets and blogs need the network. The API Tester's proxy is **on by default**. Details: [Privacy and data](docs/privacy.md).
 
-| Feature | What leaves your browser |
-|---|---|
-| One-Time Secrets | Only the encrypted secret. The key stays in the link's `#` part, which browsers do not send to servers |
-| Coder AI | Your prompts, which go to an AI service |
-| API Tester | Your request, which goes to the target API. **The CORS proxy is on by default**, so requests, including any credentials in them, pass through DevConsole's proxy. Turn it off to send them directly |
-| OpenAPI Viewer and OAuth 2.0 Tester | Requests you make from them go to the endpoints you enter |
-| Blogs | Posts and the author details you publish are public |
-| Analytics | Google Analytics counts page views and sets cookies. A content blocker turns it off |
-
-Favorites, collections, saved API requests, settings and blog drafts are stored in your own browser.
-
-The app's own summary: https://www.devconsole.org/about#privacy
-
-## Ecosystem
+## Related apps
 
 - **Security Scanner:** https://secscan.devconsole.org/
 - **AI DevConsole:** https://ai.devconsole.org/
@@ -48,4 +41,4 @@ The app's own summary: https://www.devconsole.org/about#privacy
 
 ## Contact
 
-contact@devconsole.org
+contact@devconsole.org, for questions, bug reports and requests to change or remove a blog post.

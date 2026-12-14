@@ -21,11 +21,11 @@
 ## Priority Feature Callouts (Use in promos)
 
 1. **Coder AI** - coding help, code generation, conversation export  
-   Link: https://www.devconsole.org?tab=coder-ai
+   Link: https://www.devconsole.org/coder-ai
 2. **API Tester** - REST/GraphQL, auth, tests, performance mode, code snippets  
-   Link: https://www.devconsole.org?tab=api-testing
+   Link: https://www.devconsole.org/api-testing
 3. **One-Time Secrets** - browser-encrypted, single-view sharing for sensitive text  
-   Link: https://www.devconsole.org?tab=one-time-secrets
+   Link: https://www.devconsole.org/one-time-secrets
 
 ## Trust + Security Proof Points
 
