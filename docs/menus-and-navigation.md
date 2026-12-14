@@ -6,23 +6,25 @@
 
 | # | Tab | Link | Shortcut |
 |---|---|---|---|
-| 1 | Home | `?tab=home` | Ctrl/Cmd + 1 |
-| 2 | Dev Tools | `?tab=dev-tools` | Ctrl/Cmd + 2 |
-| 3 | Coder AI | `?tab=coder-ai` | Ctrl/Cmd + 3 |
-| 4 | API Testing | `?tab=api-testing` | Ctrl/Cmd + 4 |
-| 5 | Query Builder | `?tab=code-data` | Ctrl/Cmd + 5 |
-| 6 | Secrets | `?tab=one-time-secrets` | Ctrl/Cmd + 6 |
-| 7 | Blogs | `?tab=blogs` | Ctrl/Cmd + 7 |
+| 1 | Home | `/` | Ctrl/Cmd + 1 |
+| 2 | Dev Tools | `/dev-tools` | Ctrl/Cmd + 2 |
+| 3 | Coder AI | `/coder-ai` | Ctrl/Cmd + 3 |
+| 4 | API Testing | `/api-testing` | Ctrl/Cmd + 4 |
+| 5 | Query Builder | `/query-builder` | Ctrl/Cmd + 5 |
+| 6 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 6 |
+| 7 | Blogs | `/blogs` | Ctrl/Cmd + 7 |
 
 Some browsers reserve Ctrl/Cmd + number for switching browser tabs.
 
 ## Dev Tools subtabs
 
-1. Utilities (`?tab=dev-tools&subtab=utilities`)
-2. Text Compare (`?tab=dev-tools&subtab=compare`)
-3. Docs (`?tab=dev-tools&subtab=documentation`)
+1. Utilities (`/dev-tools`)
+2. Text Compare (`/dev-tools/compare`)
+3. Docs (`/dev-tools/docs`)
 
-Link straight to a tool with `?tab=dev-tools&subtab=utilities&tool=<id>`, for example https://www.devconsole.org?tab=dev-tools&subtab=utilities&tool=jwt-decoder
+Every utility has its own page at `/tools/<name>`, for example https://www.devconsole.org/tools/jwt-decoder. Common conversions have one too, such as https://www.devconsole.org/tools/json-to-csv.
+
+Older addresses such as `?tab=api-testing` redirect to the new pages.
 
 ## Finding tools
 
@@ -46,8 +48,10 @@ Link straight to a tool with `?tab=dev-tools&subtab=utilities&tool=<id>`, for ex
 ## Other pages
 
 - About and Privacy: https://www.devconsole.org/about
+- Writing guidelines: https://www.devconsole.org/writing-guidelines
+- A blog post: `/blog/<name-of-the-post>`
 - Viewing a one-time secret: `/secret` (opened from the link you receive)
 
 ## Footer
 
-About, Privacy and Contact (contact@devconsole.org).
+About, Writing guidelines, Privacy and Contact (contact@devconsole.org).

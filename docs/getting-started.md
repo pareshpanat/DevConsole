@@ -1,0 +1,57 @@
+# Getting started
+
+Open https://www.devconsole.org. There is nothing to install and no account to create.
+
+## Paste to detect
+
+The search box on the home page recognises what you paste. Press Enter and the matching tool opens with your input already filled in.
+
+| Paste | Opens |
+|---|---|
+| A JWT (`eyJ…`) | JWT Decoder |
+| JSON | JSON Formatter |
+| A Unix timestamp or date | Timestamp Converter |
+| A cron expression | Cron Parser |
+| SQL, XML or a URL | The matching formatter or URL tool |
+| A cURL command | API Tester |
+
+You can also just type a tool's name.
+
+## Finding your way
+
+- The tabs across the top are separate pages, so you can bookmark them and use Back and Forward.
+- Every utility has its own address, such as `https://www.devconsole.org/tools/regex-tester`. Send that link to a colleague to open the same tool.
+- [Dev Tools](https://www.devconsole.org/dev-tools) lists all utilities with search and category filters.
+
+## Favorites and collections
+
+On the Dev Tools page, the star on a card marks a favorite. Favorites come first in the list and appear on the home page next to your recently used tools. **Collections** lets you group tools, for example per project. **Export** saves favorites and collections to a file, and **Import** loads it in another browser.
+
+## Where your data is kept
+
+Favorites, saved API requests, environment variables, Coder AI history, settings and blog drafts are stored in your browser. That means:
+
+- they don't follow you to another computer or browser;
+- clearing site data deletes them;
+- use the export options (Settings, Dev Tools, API Tester, Coder AI) to keep a copy.
+
+## Keyboard shortcuts
+
+| Keys | Action |
+|---|---|
+| `?` | Show shortcuts |
+| Ctrl/Cmd + 1 … 7 | Open the tabs from Home to Blogs |
+
+Some browsers keep Ctrl/Cmd + number for switching browser tabs.
+
+## Common tasks
+
+**Debug an API response.** Paste it into the [JSON Formatter](https://www.devconsole.org/tools/json-formatter). Use the JSONPath view to pull out fields, and the TypeScript view to generate types.
+
+**A login token isn't accepted.** Paste it into the [JWT Decoder](https://www.devconsole.org/tools/jwt-decoder) and check the `exp`, `aud` and `iss` claims. Then verify the signature with the secret or public key.
+
+**Share a log without leaking secrets.** Run it through the [Text Redactor](https://www.devconsole.org/tools/text-redactor) first, and read the result before sending it.
+
+**Get a spreadsheet out of JSON.** Use [JSON to CSV](https://www.devconsole.org/tools/json-to-csv).
+
+**Check when a certificate expires.** Paste the PEM block into the [Certificate Decoder](https://www.devconsole.org/tools/certificate-decoder).
