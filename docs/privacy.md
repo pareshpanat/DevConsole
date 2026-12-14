@@ -16,7 +16,7 @@ The utility tools (formatters, encoders, generators, converters, validators and 
 | OpenAPI viewer, OAuth 2.0 tester | The requests you make, to the endpoints you enter |
 | Blogs | Posts and author details you publish are public |
 | Page analytics | Google Analytics counts page views and sets cookies. A content blocker turns it off |
-| Visit count | One visit per browser session is counted, and a few details of the visit are saved. See below |
+| Visit count | One visit per browser session is counted, with a random visitor ID kept in your browser. Clearing site data removes it. See below |
 
 ## Visit count
 
