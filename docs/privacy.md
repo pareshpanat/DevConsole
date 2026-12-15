@@ -16,31 +16,29 @@ The utility tools (formatters, encoders, generators, converters, validators and 
 | OpenAPI viewer, OAuth 2.0 tester | The requests you make, to the endpoints you enter |
 | Blogs | Posts and author details you publish are public |
 | Page analytics | Google Analytics counts page views and sets cookies. A content blocker turns it off |
-| Visit count | One visit per browser session is counted, and a few details of the visit are saved. See below |
+| Visit count | One visit per browser session is counted, with a random visitor ID kept in your browser. Clearing site data removes it. See below |
 
 ## Visit count
 
-DevConsole counts visits to show how many people use the site. For each visitor it also keeps one record per day,
-so the site owner can see where visitors come from and which browsers to support.
+DevConsole counts visits to show how many people use the site. On your first visit it saves a random visitor ID in
+your browser and sends it with each visit, so returning visitors can be told apart from new ones across days. The ID
+holds nothing about you, and clearing DevConsole's site data removes it. If your browser doesn't keep the ID, a code
+made from your IP address and browser is used instead, which changes every day. The IP address itself is never
+saved, and no cookies are set for this.
 
-**What the record holds:**
+For each visitor there is one record a day, holding:
 
-- A visitor code made by hashing the IP address together with the browser details and the date. The IP address
-  itself is not saved, and the code changes every day, so visits on different days can't be linked
-- Which DevConsole site sent the visit, and the time of the first and last visit that day
-- Continent, country, region and city, worked out by Cloudflare. No exact location or postal code
-- Browser and operating system, device type and preferred language
-- The network provider, whether the visit looks like it came from a bot or a cloud server, and which Cloudflare
-  data center handled it
+- Which DevConsole site was visited, and the time of the first and last visit that day
+- Rough location from Cloudflare: continent, country, region and city, never an exact location or postal code
+- Browser, operating system, device type and preferred language
+- The network provider, whether the visit looks like a bot, and which Cloudflare data center handled it
 
-**Do Not Track and Global Privacy Control:** if your browser sends either signal, the visit is still added to the
-total, but no record is saved.
-
-No cookies are set for this. Only the site owner can see these records.
+Only the site owner can see these records. If your browser sends Do Not Track or Global Privacy Control, no ID is
+made and no record is saved, though the visit still adds to the total.
 
 ## Stored in your browser
 
-Favorites, collections, recently used tools, saved API requests and environment variables, Coder AI history, settings and blog drafts. Clearing the site's data removes them.
+Favorites, collections, recently used tools, the visit count's visitor ID, saved API requests and environment variables, Coder AI history, settings and blog drafts. Clearing the site's data removes them.
 
 Anything saved there can be read by someone else using the same browser profile. Don't keep production credentials in environment variables on a shared computer.
 
