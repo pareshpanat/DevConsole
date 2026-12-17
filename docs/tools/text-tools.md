@@ -53,6 +53,10 @@ Compare two versions of text or code line by line and see what was added, remove
 
 The comparison is exact and works on whole lines: trailing spaces and letter case count, and individual words inside a changed line are not highlighted. Both texts stay in your browser.
 
+**Share:** the Share button copies a link with both texts. They go after the `#` in the address, so opening the link sends them to no server, but anyone you give it to can read them.
+
+**From an AI assistant:** the [MCP server](../mcp-server.md) tool `open_in_diff_checker` gives you a link to this page with both versions filled in.
+
 **Two lines look identical but are marked as changed. Why?** Usually a tab against spaces, a trailing space or a different kind of quote mark.
 
 **How do I compare two files in Git?** `git diff --no-index first.txt second.txt` works even outside a repository.

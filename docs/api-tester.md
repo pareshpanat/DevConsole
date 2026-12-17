@@ -43,12 +43,15 @@ Sends the same request many times, with the number of requests and concurrency y
 
 Browsers block many cross-origin API calls. To get around that, requests go through DevConsole's proxy, which is **on by default**. That means your request, including any credentials in it, passes through DevConsole's server.
 
-Turn the proxy off to send requests directly from your browser. You need to do that for APIs on your own machine or private network, which the proxy refuses to reach, and the API must then allow cross-origin requests.
+The proxy only reaches public internet addresses. It checks the address before sending, and checks every redirect again, so a public address that redirects to a private one is refused. Requests through it can be up to 10 MB each way, wait up to 30 seconds and follow up to 10 redirects. It may also run a quick Cloudflare Turnstile person check, often with nothing to click, to stop scripts misusing it; if a request asks for one, send it again.
+
+Requests to `localhost` and other private addresses always go straight from your browser, even with the proxy on. Turn the proxy off to send any other request straight from your browser too. Either way, the API must then allow cross-origin requests from https://www.devconsole.org.
 
 ## Troubleshooting
 
 | Problem | Likely cause |
 |---|---|
 | Network error with the proxy off | The API doesn't send CORS headers for this site. Turn the proxy on, or allow the origin on your server |
-| "Private URLs are not allowed" | The proxy won't call localhost or private addresses. Turn it off |
+| "… points to a private address" or "… redirects to …, which is a private address" | The proxy only reaches public addresses, including after a redirect. Use the private address itself, which goes straight from your browser |
+| "The request proxy needs a quick person check" | Send the request again so the check can run |
 | 401 or 403 | Check the authentication type and that variables such as `{{TOKEN}}` are defined |

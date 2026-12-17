@@ -1,6 +1,6 @@
 # Tool reference
 
-All 58 utilities by category. Each entry says what the tool does, how it behaves and where its limits are. [Back to the docs hub](../index.md)
+All 69 utilities by category. Each entry says what the tool does, how it behaves and where its limits are. [Back to the docs hub](../index.md)
 
 ## [Formatters](formatters.md)
 
@@ -24,6 +24,8 @@ All 58 utilities by category. Each entry says what the tool does, how it behaves
 
 | Tool | Use it to | Open |
 |---|---|---|
+| [cURL to Code Converter](converters.md#curl-to-code-converter) | Paste a cURL command and get the same request as Python, fetch, Axios, Go, PHP, Java, C# or Ruby code. | [Open](https://www.devconsole.org/tools/curl-to-code) |
+| [SQL to MongoDB Converter](converters.md#sql-to-mongodb-converter) | Turn SQL SELECT, INSERT, UPDATE and DELETE statements into MongoDB shell queries with find and aggregate. | [Open](https://www.devconsole.org/tools/sql-to-mongodb) |
 | [Text to Binary Converter](converters.md#text-to-binary-converter) | Convert text to 8-bit binary and binary back to text, using UTF-8 so every character works. | [Open](https://www.devconsole.org/tools/text-to-binary-converter) |
 | [Color Converter: HEX, RGB and HSL](converters.md#color-converter-hex-rgb-and-hsl) | Pick a color or type a HEX or RGB value and see it in HEX, RGB and HSL with a live preview. | [Open](https://www.devconsole.org/tools/color-converter) |
 | [Hex to ASCII Converter](converters.md#hex-to-ascii-converter) | Turn text into hex bytes or decode hex back into text. Accepts spaces, colons, commas and 0x prefixes. | [Open](https://www.devconsole.org/tools/hex-to-ascii-converter) |
@@ -33,6 +35,7 @@ All 58 utilities by category. Each entry says what the tool does, how it behaves
 | [Unix Timestamp Converter](converters.md#unix-timestamp-converter) | Convert epoch timestamps to dates and back in any time zone. Detects seconds, milliseconds, microseconds and nanoseconds. | [Open](https://www.devconsole.org/tools/unix-timestamp-converter) |
 | [YAML and JSON Converter](converters.md#yaml-and-json-converter) | Convert configuration files between YAML and JSON. Unsupported syntax is reported rather than guessed. | [Open](https://www.devconsole.org/tools/yaml-json-converter) |
 | [CSV and JSON Converter](converters.md#csv-and-json-converter) | Convert CSV to a JSON array of objects and back, with correct handling of quoted fields. | [Open](https://www.devconsole.org/tools/csv-json-converter) |
+| [JSON to Code Generator](converters.md#json-to-code-generator) | Paste JSON and get matching types in TypeScript, Go, Python (Pydantic), Zod, Java, C#, Rust or Kotlin. Runs in your browser. | [Open](https://www.devconsole.org/tools/json-to-code) |
 | [Image Compressor](converters.md#image-compressor) | Shrink a photo by re-saving it as JPEG at the quality you choose. The image is never uploaded. | [Open](https://www.devconsole.org/tools/image-compressor) |
 
 ## [Development](development.md)
@@ -43,7 +46,12 @@ All 58 utilities by category. Each entry says what the tool does, how it behaves
 | [Cron Expression Parser](development.md#cron-expression-parser) | Translate a cron expression into plain English and see the next five times it will run. | [Open](https://www.devconsole.org/tools/cron-expression-parser) |
 | [cURL Command Builder](development.md#curl-command-builder) | Build a curl command from a method, URL, headers and body, correctly quoted for the shell. | [Open](https://www.devconsole.org/tools/curl-command-builder) |
 | [Code Minifier for JavaScript, CSS and HTML](development.md#code-minifier-for-javascript-css-and-html) | Remove comments and spare whitespace from JavaScript, CSS or HTML without altering strings or behaviour. | [Open](https://www.devconsole.org/tools/code-minifier) |
+| [HTTP Status Codes](development.md#http-status-codes) | Every HTTP status code from 1xx to 5xx explained, with common causes and fixes for errors such as 404, 429 and 503. | [Open](https://www.devconsole.org/tools/http-status-codes) |
 | [HTTP Headers Analyzer](development.md#http-headers-analyzer) | Paste HTTP headers to see what each one does, which security headers are present and what gives away your stack. | [Open](https://www.devconsole.org/tools/http-headers-analyzer) |
+| [DNS Lookup](development.md#dns-lookup) | Look up a domain's DNS records (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA, SRV) or an IP address's reverse DNS, with TTLs and DNSSEC status. | [Open](https://www.devconsole.org/tools/dns-lookup) |
+| [Meta Tag Checker (Open Graph, Twitter Card)](development.md#meta-tag-checker-open-graph-twitter-card) | Check a page's title, meta description, canonical, robots, Open Graph and Twitter/X card tags, see how a shared link will look, and test that og:image loads. | [Open](https://www.devconsole.org/tools/meta-tag-checker) |
+| [CORS Checker](development.md#cors-checker) | Check whether a browser would let a page on one origin call your API: sends the OPTIONS preflight, checks Access-Control-Allow-Origin, methods, headers and credentials, and shows the headers to add. | [Open](https://www.devconsole.org/tools/cors-checker) |
+| [URL Inspector (Redirects, Headers, Caching)](development.md#url-inspector-redirects-headers-caching) | Follow a URL's redirect chain and see its status, response headers, Cache-Control, ETag, CDN cache status, Brotli or gzip compression, size and timing, with what to fix. | [Open](https://www.devconsole.org/tools/url-inspector) |
 | [JavaScript Playground](development.md#javascript-playground) | Write and run JavaScript in a sandbox and read the console output, without setting anything up. | [Open](https://www.devconsole.org/tools/javascript-playground) |
 | [.gitignore Generator](development.md#gitignore-generator) | Combine ready made ignore rules for Node, React, Python, Java, editors and environment files. | [Open](https://www.devconsole.org/tools/gitignore-generator) |
 
@@ -59,7 +67,7 @@ All 58 utilities by category. Each entry says what the tool does, how it behaves
 | [Basic Auth Header Generator](security.md#basic-auth-header-generator) | Create the Authorization: Basic header for a username and password. | [Open](https://www.devconsole.org/tools/basic-auth-header-generator) |
 | [Password Generator](security.md#password-generator) | Generate strong random passwords from 4 to 64 characters using your browser's cryptographic random source. | [Open](https://www.devconsole.org/tools/password-generator) |
 | [Password Strength Checker](security.md#password-strength-checker) | Check a password against length and character rules. It is analysed in your browser only. | [Open](https://www.devconsole.org/tools/password-strength-checker) |
-| [OAuth 2.0 Tester](security.md#oauth-20-tester) | Build authorization URLs and request tokens with the common OAuth 2.0 grant types. | [Open](https://www.devconsole.org/tools/oauth-2-tester) |
+| [OAuth 2.0 Tester](security.md#oauth-20-tester) | Build authorization URLs with PKCE and request tokens with the common OAuth 2.0 grant types. Share links never include secrets. | [Open](https://www.devconsole.org/tools/oauth-2-tester) |
 | [Text Redactor](security.md#text-redactor) | Mask emails, API keys, tokens, card numbers and other sensitive values before sharing logs. | [Open](https://www.devconsole.org/tools/text-redactor) |
 
 ## [Generators](generators.md)
@@ -78,6 +86,8 @@ All 58 utilities by category. Each entry says what the tool does, how it behaves
 | Tool | Use it to | Open |
 |---|---|---|
 | [Email Validator](validators.md#email-validator) | Check that an email address is written in a valid form. The address stays in your browser. | [Open](https://www.devconsole.org/tools/email-validator) |
+| [JSON Schema Validator and Generator](validators.md#json-schema-validator-and-generator) | Check JSON against a JSON Schema and see every error with its path, or generate a schema from sample JSON. Supports drafts 4 to 2020-12. | [Open](https://www.devconsole.org/tools/json-schema-validator) |
+| [Email Domain Checker (MX, SPF, DKIM, DMARC)](validators.md#email-domain-checker-mx-spf-dkim-dmarc) | Check a domain's email setup: MX records, SPF with its 10-lookup limit, DMARC policy, DKIM keys, MTA-STS and TLS reporting, with what to fix. | [Open](https://www.devconsole.org/tools/email-domain-checker) |
 
 ## [Text Tools](text-tools.md)
 
@@ -94,6 +104,7 @@ All 58 utilities by category. Each entry says what the tool does, how it behaves
 
 | Tool | Use it to | Open |
 |---|---|---|
+| [Database Query Builder](data-tools.md#database-query-builder) | Build SQL, MongoDB, Redis, Cassandra and Elasticsearch queries visually and copy the code. | [Open](https://www.devconsole.org/tools/database-query-builder) |
 | [Data Cleaner](data-tools.md#data-cleaner) | Trim lines, remove blanks and duplicates, collapse spaces and strip characters from pasted data. | [Open](https://www.devconsole.org/tools/data-cleaner) |
 | [Data Profiler](data-tools.md#data-profiler) | See row and column counts, data types, unique and missing values and numeric ranges for CSV or JSON. | [Open](https://www.devconsole.org/tools/data-profiler) |
 | [Markdown, HTML and CSV Table Generator](data-tools.md#markdown-html-and-csv-table-generator) | Create an empty table with your own column names in Markdown, HTML or CSV. | [Open](https://www.devconsole.org/tools/table-generator) |

@@ -2,6 +2,8 @@
 
 [All tools](README.md) · [Docs hub](../index.md)
 
+- [cURL to Code Converter](#curl-to-code-converter)
+- [SQL to MongoDB Converter](#sql-to-mongodb-converter)
 - [Text to Binary Converter](#text-to-binary-converter)
 - [Color Converter: HEX, RGB and HSL](#color-converter-hex-rgb-and-hsl)
 - [Hex to ASCII Converter](#hex-to-ascii-converter)
@@ -11,7 +13,32 @@
 - [Unix Timestamp Converter](#unix-timestamp-converter)
 - [YAML and JSON Converter](#yaml-and-json-converter)
 - [CSV and JSON Converter](#csv-and-json-converter)
+- [JSON to Code Generator](#json-to-code-generator)
 - [Image Compressor](#image-compressor)
+
+## cURL to Code Converter
+
+Paste a cURL command and get the same request as Python, fetch, Axios, Go, PHP, Java, C# or Ruby code.
+
+**Open it:** https://www.devconsole.org/tools/curl-to-code
+
+The command is read the way a shell reads it, so single and double quotes, `$'...'` strings and lines ending in a backslash all work. `-u user:password` becomes the language's own basic authentication where it has one, a JSON body stays JSON, and `-d 'a=1&b=2'` becomes form data. Every string in the code is escaped for that language, so quotes, backslashes and `$` signs in your data arrive unchanged.
+
+**Which curl options are converted?** The method (`-X`), the URL, headers (`-H`), data (`-d`, `--data-raw`, `--data-binary`, `--data-urlencode` and `--json`), `-u` for basic authentication, `-A`, `-e`, `-b` for cookies, and `-G`, which moves the data into the query string. Options the code can't reproduce, such as `-F` file uploads, `-x` proxies or `-k`, are listed under the result so you know what to add.
+
+**Is my command sent anywhere?** No. It's converted in your browser. A copied command often holds a token, a cookie or a password, so nothing leaves the page.
+
+## SQL to MongoDB Converter
+
+Turn SQL SELECT, INSERT, UPDATE and DELETE statements into MongoDB shell queries with find and aggregate.
+
+**Open it:** https://www.devconsole.org/tools/sql-to-mongodb
+
+WHERE conditions map to MongoDB operators: `=` to a plain match, `!=` to `$ne`, comparisons to `$gt`, `$gte`, `$lt` and `$lte`, IN to `$in`, BETWEEN to a range, LIKE to a regular expression and IS NULL to `null`. AND, OR and NOT become a combined filter, `$or` and `$nor`. Numbers, strings, TRUE, FALSE and NULL keep their types.
+
+**Can it convert JOINs?** No. MongoDB joins collections with the `$lookup` aggregation stage, and the right pipeline depends on how your documents are shaped, so the converter tells you instead of guessing. Subqueries and functions other than COUNT, SUM, AVG, MIN and MAX aren't converted either.
+
+**Does IS NULL match missing fields?** Yes. In MongoDB, `{ field: null }` matches documents where the field is null or doesn't exist at all. Use `{ field: { $exists: false } }` when you want only the documents without the field.
 
 ## Text to Binary Converter
 
@@ -126,6 +153,20 @@ Quoting follows RFC 4180, so a field like `"Doe, Jane"` stays one value, quotes 
 **Why are my numbers in quotes?** CSV has no types: everything is text. Converting guesswork could damage values such as postcodes with leading zeros, so they are left as strings.
 
 **What about semicolon separated files?** This converter expects commas. Change the separator in your spreadsheet's export settings first.
+
+## JSON to Code Generator
+
+Paste JSON and get matching types in TypeScript, Go, Python (Pydantic), Zod, Java, C#, Rust or Kotlin. Runs in your browser.
+
+**Open it:** https://www.devconsole.org/tools/json-to-code
+
+When the JSON is an array of objects, the fields are merged across all of them. A field missing from some items is marked optional, and a field that is sometimes `null` becomes nullable. Whole numbers become integer types (`int64`, `long`, `i64`) in the typed languages, and a field that mixes whole and decimal numbers becomes a float.
+
+Field names follow each language's style (`firstName` in Java and Kotlin, `first_name` in Python and Rust, `FirstName` in Go and C#), and the original JSON key is kept with a struct tag, an alias or an attribute wherever the two differ, so the types read and write the same JSON.
+
+**Which libraries does the output use?** Go uses `encoding/json` tags, Python uses Pydantic models, Java uses records with Jackson's `@JsonProperty`, C# uses `System.Text.Json` attributes and `required` (.NET 7 or later), Rust uses serde, and Kotlin uses kotlinx.serialization.
+
+**Why is a field typed as any, Object or Value?** The sample had different kinds of value in that field, for example a number in one item and a string in another, or only `null`. Give a sample with a real value, or change the type by hand.
 
 ## Image Compressor
 
