@@ -1,9 +1,9 @@
 # Feature Overview
 
-![DevConsole](https://img.shields.io/badge/DevConsole-Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Utilities-58-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
+![DevConsole](https://img.shields.io/badge/DevConsole-Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Utilities-69-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
 
 **Main URL:** https://www.devconsole.org
-**Last verified:** December 14, 2026
+**Last updated:** December 17, 2026
 
 ## Home
 
@@ -22,7 +22,16 @@ https://www.devconsole.org/api-testing
 - Response tests (status, time, body, header, JSON field) and performance mode
 - Import from Postman, cURL or OpenAPI; export as a Postman collection
 - Code snippets in JavaScript, Node.js, Python, cURL, PHP, Java, Go, C# and Ruby
-- Optional CORS proxy, **on by default** (see [Privacy](privacy.md))
+- Optional CORS proxy, **on by default**, public addresses only; `localhost` and private addresses go straight from your browser (see [Privacy](privacy.md))
+
+## MCP Server
+
+https://www.devconsole.org/mcp-server
+
+- An [MCP](https://modelcontextprotocol.io) server at `https://www.devconsole.org/mcp` that AI assistants and editors connect to, free and with no sign-in
+- 11 tools: send API requests, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open the API Tester, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
+- Setup steps for Claude, Claude Code, VS Code, GitHub Copilot, Codex, ChatGPT, Cursor, Windsurf, Zed, Gemini CLI and Cline
+- Reaches public addresses only. Guide: [MCP server](mcp-server.md)
 
 ## Coder AI
 
@@ -36,7 +45,7 @@ https://www.devconsole.org/coder-ai
 
 ## Database Query Builder
 
-https://www.devconsole.org/query-builder
+https://www.devconsole.org/tools/database-query-builder (it moved from `/query-builder`, which still redirects)
 
 - Builders for SQL, MongoDB, Redis, Cassandra and Elasticsearch
 - Highlighted output next to the form
@@ -71,13 +80,13 @@ https://www.devconsole.org/blogs
 - Drafts save automatically in your browser
 - Each post has its own address and link preview
 
-## Tool catalog (60 links)
+## Tool catalog (71 links)
 
 For how each tool behaves and its limits, see the [tool reference](tools/README.md).
 
-58 utilities plus Text Compare and Documentation Tools (listed above).
+69 utilities plus Text Compare and Documentation Tools (listed above).
 
-[Security](#security-10) · [Formatters](#formatters-5) · [Converters](#converters-10) · [Encoders](#encoders-3) · [Generators](#generators-6) · [Text Tools](#text-tools-6) · [Development](#development-7) · [Design](#design-5) · [Data Tools](#data-tools-5) · [Validators](#validators-1)
+[Security](#security-10) · [Formatters](#formatters-5) · [Converters](#converters-13) · [Encoders](#encoders-3) · [Generators](#generators-6) · [Text Tools](#text-tools-6) · [Development](#development-12) · [Design](#design-5) · [Data Tools](#data-tools-6) · [Validators](#validators-3)
 
 ### Security (10)
 
@@ -89,7 +98,7 @@ For how each tool behaves and its limits, see the [tool reference](tools/README.
 | [Hash Generator](https://www.devconsole.org/tools/hash-generator) | Generate MD5, SHA-1, SHA-256, SHA-512 hashes |
 | [JWT Decoder](https://www.devconsole.org/tools/jwt-decoder) | Decode and inspect JSON Web Tokens |
 | [JWT Generator](https://www.devconsole.org/tools/jwt-generator) | Generate signed JSON Web Tokens |
-| [OAuth 2.0 Tester](https://www.devconsole.org/tools/oauth-2-tester) | Test OAuth 2.0 flows and authorization |
+| [OAuth 2.0 Tester](https://www.devconsole.org/tools/oauth-2-tester) | Test OAuth 2.0 flows, with PKCE and share links |
 | [Password Generator](https://www.devconsole.org/tools/password-generator) | Generate secure random passwords |
 | [Password Strength Meter](https://www.devconsole.org/tools/password-strength-checker) | Analyze password strength and security |
 | [Text Redactor](https://www.devconsole.org/tools/text-redactor) | Mask emails, keys, tokens and PII in logs before sharing |
@@ -104,18 +113,21 @@ For how each tool behaves and its limits, see the [tool reference](tools/README.
 | [SQL Formatter](https://www.devconsole.org/tools/sql-formatter) | Format and beautify SQL queries |
 | [XML Formatter](https://www.devconsole.org/tools/xml-formatter) | Format and validate XML with tree view |
 
-### Converters (10)
+### Converters (13)
 
 | Tool | What it does |
 |---|---|
 | [Binary/Text Converter](https://www.devconsole.org/tools/text-to-binary-converter) | Convert between Binary and Text |
 | [Color Converter](https://www.devconsole.org/tools/color-converter) | Convert between HEX, RGB, HSL color formats |
 | [CSV ↔ JSON Converter](https://www.devconsole.org/tools/csv-json-converter) | Convert between CSV and JSON formats |
+| [cURL to Code](https://www.devconsole.org/tools/curl-to-code) | Turn a cURL command into Python, fetch, Axios, Go and other languages |
 | [File Size Converter](https://www.devconsole.org/tools/file-size-converter) | Convert between bytes, KB, MB, GB, TB |
 | [Hex/ASCII Converter](https://www.devconsole.org/tools/hex-to-ascii-converter) | Convert between Hex and ASCII |
 | [Image Compressor](https://www.devconsole.org/tools/image-compressor) | Compress images with quality control |
 | [Image to Base64](https://www.devconsole.org/tools/image-to-base64) | Convert images to Base64 strings |
+| [JSON to Code](https://www.devconsole.org/tools/json-to-code) | Generate types from JSON in TypeScript, Go, Python, Zod and more |
 | [Number Base Converter](https://www.devconsole.org/tools/number-base-converter) | Convert between decimal, binary, octal, hex |
+| [SQL to MongoDB](https://www.devconsole.org/tools/sql-to-mongodb) | Convert SQL statements into MongoDB queries |
 | [Timestamp Converter](https://www.devconsole.org/tools/unix-timestamp-converter) | Convert between timestamps and dates |
 | [YAML Converter](https://www.devconsole.org/tools/yaml-json-converter) | Convert between YAML and JSON |
 
@@ -149,17 +161,22 @@ For how each tool behaves and its limits, see the [tool reference](tools/README.
 | [Markdown Editor](https://www.devconsole.org/tools/markdown-editor) | Edit Markdown with live preview |
 | [Text Statistics](https://www.devconsole.org/tools/word-counter) | Analyze text and get detailed statistics |
 
-### Development (7)
+### Development (12)
 
 | Tool | What it does |
 |---|---|
 | [.gitignore Generator](https://www.devconsole.org/tools/gitignore-generator) | Generate .gitignore files for projects |
 | [Code Minifier](https://www.devconsole.org/tools/code-minifier) | Minify HTML, CSS, and JavaScript |
 | [Code Playground](https://www.devconsole.org/tools/javascript-playground) | JavaScript REPL with console output |
+| [CORS Checker](https://www.devconsole.org/tools/cors-checker) | Check whether a browser may call your API, and which headers to add |
 | [Cron Parser](https://www.devconsole.org/tools/cron-expression-parser) | Parse and explain cron expressions |
 | [cURL Builder](https://www.devconsole.org/tools/curl-command-builder) | Build cURL commands easily |
+| [DNS Lookup](https://www.devconsole.org/tools/dns-lookup) | Look up DNS records and reverse DNS |
 | [HTTP Headers Analyzer](https://www.devconsole.org/tools/http-headers-analyzer) | Analyze and explain HTTP headers |
+| [HTTP Status Codes](https://www.devconsole.org/tools/http-status-codes) | Every status code explained, with causes and fixes |
+| [Meta Tag Checker](https://www.devconsole.org/tools/meta-tag-checker) | Check title, Open Graph and Twitter card tags and preview a shared link |
 | [Regex Tester](https://www.devconsole.org/tools/regex-tester) | Test regular expressions |
+| [URL Inspector](https://www.devconsole.org/tools/url-inspector) | Follow redirects and check headers, caching and compression |
 
 ### Design (5)
 
@@ -171,7 +188,7 @@ For how each tool behaves and its limits, see the [tool reference](tools/README.
 | [Contrast Checker](https://www.devconsole.org/tools/contrast-checker) | WCAG contrast ratio with AA/AAA checks and auto-fix |
 | [CSS Gradient Generator](https://www.devconsole.org/tools/css-gradient-generator) | Build linear, radial and conic gradients with live CSS |
 
-### Data Tools (5)
+### Data Tools (6)
 
 | Tool | What it does |
 |---|---|
@@ -179,13 +196,16 @@ For how each tool behaves and its limits, see the [tool reference](tools/README.
 | [Data Cleaner](https://www.devconsole.org/tools/data-cleaner) | Clean and normalize data with various options |
 | [Data Profiler](https://www.devconsole.org/tools/data-profiler) | Analyze and get statistics about datasets |
 | [Data Table Generator](https://www.devconsole.org/tools/table-generator) | Generate tables in Markdown, HTML, or CSV |
+| [Database Query Builder](https://www.devconsole.org/tools/database-query-builder) | Build SQL, MongoDB, Redis, Cassandra and Elasticsearch queries |
 | [Schema Designer](https://www.devconsole.org/tools/database-schema-designer) | Design database schemas visually |
 
-### Validators (1)
+### Validators (3)
 
 | Tool | What it does |
 |---|---|
+| [Email Domain Checker](https://www.devconsole.org/tools/email-domain-checker) | Check MX, SPF, DKIM, DMARC, MTA-STS and TLS reporting records |
 | [Email Validator](https://www.devconsole.org/tools/email-validator) | Validate email addresses |
+| [JSON Schema Validator](https://www.devconsole.org/tools/json-schema-validator) | Validate JSON against a schema, or generate one from sample JSON |
 
 ## Ecosystem apps
 

@@ -1,8 +1,8 @@
 # DevConsole
 
-![Status](https://img.shields.io/badge/Status-Live-success) ![Tools](https://img.shields.io/badge/Utilities-58-2563eb) ![Site](https://img.shields.io/badge/Web-www.devconsole.org-0ea5e9)
+![Status](https://img.shields.io/badge/Status-Live-success) ![Tools](https://img.shields.io/badge/Utilities-69-2563eb) ![Site](https://img.shields.io/badge/Web-www.devconsole.org-0ea5e9)
 
-DevConsole is a free developer workspace that runs in your browser: 58 utilities, an AI coding assistant, an API tester, a database query builder and one-time secret sharing. No sign-up.
+DevConsole is a free developer workspace that runs in your browser: 69 utilities, an AI coding assistant, an API tester, one-time secret sharing and an MCP server for AI assistants. No sign-up.
 
 **Live app:** https://www.devconsole.org
 
@@ -16,7 +16,9 @@ DevConsole is a free developer workspace that runs in your browser: 58 utilities
 | Call a REST or GraphQL API | [API Tester](https://www.devconsole.org/api-testing) | [API Tester](docs/api-tester.md) |
 | Send someone a password safely | [One-Time Secrets](https://www.devconsole.org/one-time-secrets) | [One-Time Secrets](docs/one-time-secrets.md) |
 | Get help with code | [Coder AI](https://www.devconsole.org/coder-ai) | [Coder AI](docs/coder-ai.md) |
-| Build a database query | [Query Builder](https://www.devconsole.org/query-builder) | [Query Builder](docs/query-builder.md) |
+| Build a database query | [Query Builder](https://www.devconsole.org/tools/database-query-builder) | [Query Builder](docs/query-builder.md) |
+| Check DNS, email records, CORS or redirects | [DNS Lookup](https://www.devconsole.org/tools/dns-lookup) | [Development tools](docs/tools/development.md) |
+| Let my AI assistant call APIs and run checks | [MCP Server](https://www.devconsole.org/mcp-server) | [MCP server](docs/mcp-server.md) |
 | Publish a technical post | [Blogs](https://www.devconsole.org/blogs) | [Blogs](docs/blogs.md) |
 
 **Quick tip:** you don't have to pick a tool first. Paste a token, some JSON, a timestamp or a cURL command into the search box on the home page and press Enter. More in [Getting started](docs/getting-started.md).
@@ -25,13 +27,14 @@ DevConsole is a free developer workspace that runs in your browser: 58 utilities
 
 - [Docs hub](docs/index.md): every guide in one place
 - [Getting started](docs/getting-started.md)
-- [Tool reference](docs/tools/README.md): all 58 utilities, how they behave and their limits
+- [Tool reference](docs/tools/README.md): all 69 utilities, how they behave and their limits
+- [MCP server](docs/mcp-server.md): connect an AI assistant and see what each tool sends
 - [FAQ and troubleshooting](docs/faq.md)
 - [Privacy and data](docs/privacy.md)
 
 ## Privacy in short
 
-The utility tools (formatters, encoders, generators, converters and so on) process your input in your browser. Coder AI, the API Tester, the OAuth tester, the OpenAPI viewer, one-time secrets and blogs need the network. The API Tester's proxy is **on by default**. Details: [Privacy and data](docs/privacy.md).
+The utility tools (formatters, encoders, generators, converters and so on) process your input in your browser. Coder AI, the API Tester, the OAuth tester, the OpenAPI viewer, DNS Lookup, the Email Domain Checker, the Meta Tag Checker, the CORS Checker, the URL Inspector, one-time secrets and blogs need the network. The API Tester's proxy is **on by default** and only reaches public addresses. The MCP server is separate from the site's tools and has its own privacy rules. Details: [Privacy and data](docs/privacy.md).
 
 ## Related apps
 

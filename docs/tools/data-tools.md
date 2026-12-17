@@ -2,11 +2,26 @@
 
 [All tools](README.md) · [Docs hub](../index.md)
 
+- [Database Query Builder](#database-query-builder)
 - [Data Cleaner](#data-cleaner)
 - [Data Profiler](#data-profiler)
 - [Markdown, HTML and CSV Table Generator](#markdown-html-and-csv-table-generator)
 - [Database Schema Designer](#database-schema-designer)
 - [CSV, JSON and XML Converter](#csv-json-and-xml-converter)
+
+## Database Query Builder
+
+Build SQL, MongoDB, Redis, Cassandra and Elasticsearch queries visually and copy the code.
+
+**Open it:** https://www.devconsole.org/tools/database-query-builder
+
+Export Code wraps the query in a program for JavaScript, Python, PHP, Java or Go, using the native driver or an ORM such as Prisma, Sequelize, Mongoose, SQLAlchemy or GORM where one fits. The other tabs convert queries between SQL and MongoDB, generate batches of INSERT statements with test data, and turn CSV rows into INSERT statements.
+
+**Full guide:** [Database Query Builder](../query-builder.md).
+
+**Does it connect to my database?** No. It only writes the query and the code around it. Nothing is sent anywhere, and you run the result against your own database.
+
+**Are the generated queries safe to use with user input?** Treat them as a starting point. Before using one in an application, pass user-supplied values as parameters rather than pasting them into the query text, to avoid SQL injection.
 
 ## Data Cleaner
 

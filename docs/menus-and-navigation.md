@@ -10,7 +10,7 @@
 | 2 | Dev Tools | `/dev-tools` | Ctrl/Cmd + 2 |
 | 3 | Coder AI | `/coder-ai` | Ctrl/Cmd + 3 |
 | 4 | API Testing | `/api-testing` | Ctrl/Cmd + 4 |
-| 5 | Query Builder | `/query-builder` | Ctrl/Cmd + 5 |
+| 5 | MCP | `/mcp-server` | Ctrl/Cmd + 5 |
 | 6 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 6 |
 | 7 | Blogs | `/blogs` | Ctrl/Cmd + 7 |
 
@@ -24,11 +24,12 @@ Some browsers reserve Ctrl/Cmd + number for switching browser tabs.
 
 Every utility has its own page at `/tools/<name>`, for example https://www.devconsole.org/tools/jwt-decoder. Common conversions have one too, such as https://www.devconsole.org/tools/json-to-csv.
 
-Older addresses such as `?tab=api-testing` redirect to the new pages.
+Older addresses such as `?tab=api-testing` redirect to the new pages. The Query Builder used to be tab 5 at `/query-builder`; it is now a Data Tools page at https://www.devconsole.org/tools/database-query-builder, and the old address redirects there.
 
 ## Finding tools
 
 - Search or paste on the home page
+- Command palette: Ctrl/Cmd + K, from any page
 - In Utilities: search, filter by category, mark favorites, organize collections, and export or import them
 
 ## Header
@@ -54,4 +55,4 @@ Older addresses such as `?tab=api-testing` redirect to the new pages.
 
 ## Footer
 
-About, Writing guidelines, Privacy and Contact (contact@devconsole.org).
+About, Writing guidelines, MCP server, Privacy and Contact (contact@devconsole.org).

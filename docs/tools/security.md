@@ -111,15 +111,21 @@ Treat the score as a checklist, not a guarantee. It does not know about leaked p
 
 ## OAuth 2.0 Tester
 
-Build authorization URLs and request tokens with the common OAuth 2.0 grant types.
+Build authorization URLs with PKCE and request tokens with the common OAuth 2.0 grant types. Share links never include secrets.
 
 **Open it:** https://www.devconsole.org/tools/oauth-2-tester
 
-Token requests go straight from your browser to the address you enter, not through DevConsole. Many providers block browser requests with CORS; if you see a network error, run the same request with curl. PKCE is not supported, so providers that require it will refuse the exchange. Use test credentials, not production secrets.
+PKCE (RFC 7636) is on by default for the authorization code grant. When you build the authorization URL, a new random code verifier is made in your browser and its `S256` code challenge goes into the URL; the verifier itself is sent only with the token request. After you sign in, paste the whole address you're sent back to: the code is read from it and its `state` is checked against the one this page sent.
+
+Token requests go straight from your browser to the address you enter, not through DevConsole. Many providers block browser requests with CORS; if you see a network error, run the same request with curl. The Share button copies a link with the grant type, endpoints, redirect URI, client ID, scope and PKCE setting. The client secret, password, codes and tokens are never put in it. Use test credentials, not production secrets.
+
+**From an AI assistant:** the [MCP server](../mcp-server.md) tool `open_in_oauth_tester` gives you a link to this page with your provider's endpoints, client ID, scope and PKCE filled in. It never takes a client secret, password or token.
 
 **Which grant should a new app use?** Authorization code with PKCE for anything a user signs in to, and client credentials for server to server calls.
 
-**Where do I find the authorization code?** After you approve, the provider sends your browser to the redirect URI with `?code=...` in the address.
+**Where do I find the authorization code?** After you approve, the provider sends your browser to the redirect URI with `?code=...` in the address. Paste the whole address into Authorization Code and the code is taken from it.
+
+**Do I need a client secret with PKCE?** Not for a public client, such as a single-page or mobile app, which can't keep a secret. Leave Client Secret empty and the token request sends the code verifier instead. A confidential client that has a secret sends both.
 
 ## Text Redactor
 

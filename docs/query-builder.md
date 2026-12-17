@@ -1,6 +1,8 @@
 # Database Query Builder
 
-https://www.devconsole.org/query-builder
+https://www.devconsole.org/tools/database-query-builder
+
+It is one of the Data Tools now. The old address, `/query-builder`, redirects here.
 
 Fill in a form and get the query, for SQL, MongoDB, Redis, Cassandra and Elasticsearch. It writes queries only; it never connects to a database.
 
