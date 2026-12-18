@@ -14,6 +14,8 @@
 
 **My favorites or history disappeared.** They live in your browser's storage. Private windows, another browser or clearing site data start empty. Export what you want to keep.
 
+**My older Coder AI chats are gone.** Coder AI keeps your 20 newest chats, each for 7 days after its last message. Export a chat to keep it longer.
+
 **How do I move to another computer?** Export from Dev Tools (favorites and collections), Settings, the API Tester or Coder AI, and import or keep the files there.
 
 ## Tools

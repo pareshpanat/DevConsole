@@ -36,7 +36,7 @@ DevConsole is a free developer workspace that runs in your browser: 69 utilities
 
 ## Privacy in short
 
-The utility tools (formatters, encoders, generators, converters and so on) process your input in your browser. Coder AI, the API Tester, the OAuth tester, the OpenAPI viewer, DNS Lookup, the Email Domain Checker, the Meta Tag Checker, the CORS Checker, the URL Inspector, one-time secrets and blogs need the network. The Mock Server saves your mocks on DevConsole's mock server, where anyone with a mock's address can call it, so keep real data out of them. The API Tester's proxy is **on by default** and only reaches public addresses. The MCP server is separate from the site's tools and has its own privacy rules. Details: [Privacy and data](docs/privacy.md).
+The utility tools (formatters, encoders, generators, converters and so on) process your input in your browser. Coder AI, the API Tester, the OAuth tester, the OpenAPI viewer, DNS Lookup, the Email Domain Checker, the Meta Tag Checker, the CORS Checker, the URL Inspector, one-time secrets and blogs need the network. The Mock Server saves your mocks on DevConsole's mock server, where anyone with a mock's address can call it, so keep real data out of them. A Coder AI chat you share is encrypted in your browser and kept on DevConsole's Coder AI service for 7 days. The API Tester's proxy is **on by default** and only reaches public addresses. The MCP server is separate from the site's tools and has its own privacy rules. Details: [Privacy and data](docs/privacy.md).
 
 ## Related apps
 

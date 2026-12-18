@@ -20,7 +20,7 @@
 
 ## Priority Feature Callouts (Use in promos)
 
-1. **Coder AI** - coding help, code generation, conversation export  
+1. **Coder AI** - coding help, code generation, conversation export, 7-day share links  
    Link: https://www.devconsole.org/coder-ai
 2. **API Tester** - REST/GraphQL, auth, tests, performance mode, code snippets  
    Link: https://www.devconsole.org/api-testing
