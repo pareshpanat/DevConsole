@@ -49,7 +49,8 @@ https://www.devconsole.org/mcp-server
 https://www.devconsole.org/coder-ai
 
 - Chat for code, debugging and ideas, with starter prompts
-- Conversation history with search
+- Conversation history with search: the 20 newest chats, each kept for 7 days after its last message
+- Share a chat by an encrypted link that expires after 7 days, with a warning when the chat looks like it holds a secret
 - Stop, retry, regenerate and edit messages
 - Highlighted code blocks with a copy button
 - Export a conversation as Markdown or JSON

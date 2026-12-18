@@ -11,7 +11,7 @@ The utility tools (formatters, encoders, generators, converters, validators and 
 | Feature | What is sent |
 |---|---|
 | One-Time Secrets | Only the encrypted secret. The key stays in the link's `#` part |
-| Coder AI | Your prompts, to an AI service |
+| Coder AI | Your prompts, to an AI service. A chat you **share** is encrypted in your browser, and only the encrypted text is kept on DevConsole's Coder AI service (genai.devconsole.org) for 7 days. The key stays in the link's `#` part. A code made from your IP address limits how many chats one address shares a day; the address itself isn't saved. Details: [Sharing a chat](coder-ai.md#sharing-a-chat) |
 | API Tester | Your request, to the target API. **With the proxy on (the default)** it passes through DevConsole, including credentials. The proxy only reaches public addresses; requests to `localhost` and private addresses go straight from your browser |
 | OpenAPI viewer, OAuth 2.0 tester | The requests you make, to the endpoints you enter. OAuth tester share links never include the client secret, password, codes or tokens |
 | DNS Lookup, Email Domain Checker | The domain you enter, straight from your browser to Cloudflare's public DNS resolver (1.1.1.1). DevConsole's server isn't involved |
@@ -45,7 +45,7 @@ made and no record is saved, though the visit still adds to the total.
 
 ## Stored in your browser
 
-Favorites, collections, recently used tools, the visit count's visitor ID, saved API requests and environment variables, Coder AI history, settings and blog drafts. Clearing the site's data removes them.
+Favorites, collections, recently used tools, the visit count's visitor ID, saved API requests and environment variables, Coder AI history (the 20 newest chats, each for 7 days after its last message), settings and blog drafts. Clearing the site's data removes them.
 
 Anything saved there can be read by someone else using the same browser profile. Don't keep production credentials in environment variables on a shared computer.
 
