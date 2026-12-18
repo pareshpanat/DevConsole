@@ -2,13 +2,13 @@
 
 https://www.devconsole.org/mcp-server
 
-DevConsole has an [MCP](https://modelcontextprotocol.io) server that AI assistants and code editors can connect to. Once it's connected, your assistant can send API requests and read the responses, look up DNS records, check a domain's email setup, a page's meta tags, an API's CORS headers and a URL's redirects and caching, and hand you links that open the API Tester, OAuth 2.0 tester, Regex Tester, JavaScript Playground or Diff Checker with everything filled in.
+DevConsole has an [MCP](https://modelcontextprotocol.io) server that AI assistants and code editors can connect to. Once it's connected, your assistant can send API requests and read the responses, create live mock APIs, look up DNS records, check a domain's email setup, a page's meta tags, an API's CORS headers and a URL's redirects and caching, and hand you links that open the API Tester, OAuth 2.0 tester, Regex Tester, JavaScript Playground or Diff Checker with everything filled in.
 
 It's free and needs no account or API key. [Docs hub](index.md)
 
 - [Address](#address)
 - [Connect your assistant](#connect-your-assistant)
-- [The 11 tools](#the-11-tools)
+- [The 12 tools](#the-12-tools)
 - [What to expect](#what-to-expect)
 - [What each tool sends](#what-each-tool-sends)
 - [Things to ask](#things-to-ask)
@@ -281,7 +281,7 @@ Local bridge (mcpServers entry):
   }
 }
 ```
-## The 11 tools
+## The 12 tools
 
 | Tool | What it does | Sends a request from DevConsole's server? |
 |---|---|---|
@@ -292,12 +292,13 @@ Local bridge (mcpServers entry):
 | `check_meta_tags` | Fetches a page and checks its title, description, canonical, robots, Open Graph and Twitter card tags, and that `og:image` loads. Same as the [Meta Tag Checker](tools/development.md#meta-tag-checker-open-graph-twitter-card). | Yes, GET or HEAD only, no cookies |
 | `check_cors` | Sends the preflight a browser would and says whether a page on your origin may call the API, with the Access-Control headers to add. Same as the [CORS Checker](tools/development.md#cors-checker). | Yes, OPTIONS and GET or HEAD only, header names but never their values |
 | `inspect_url` | Follows a URL's redirects and reports each hop, the response headers, caching, compression and timing, with a link to [SecScan](https://secscan.devconsole.org/) for security headers. Same as the [URL Inspector](tools/development.md#url-inspector-redirects-headers-caching). | Yes, GET or HEAD only |
+| `create_mock_api` | Creates a live mock API on the [Mock Server](mock-server.md) from a list of routes, or from an OpenAPI 3, Swagger 2 or Postman v2.1 file, and gives you its base address, one address per route, its API docs page and an edit link that's for you only. | Saves the mock on DevConsole's mock server |
 | `open_in_oauth_tester` | Gives you a link to the [OAuth 2.0 tester](tools/security.md#oauth-20-tester) with your provider's endpoints, client ID, scope and PKCE filled in. | No |
 | `open_in_regex_tester` | Gives you a link to the [Regex Tester](tools/development.md#regex-tester) with a pattern, flags, test text and replacement filled in. | No |
 | `open_in_javascript_playground` | Gives you a link to the [JavaScript Playground](tools/development.md#javascript-playground) with code filled in. | No |
 | `open_in_diff_checker` | Gives you a link to the [Diff Checker](tools/text-tools.md#diff-checker) with two versions of a text side by side. | No |
 
-`send_api_request` is the only tool that can change anything, because it can send POST, PUT, PATCH and DELETE requests. The other ten only read or make links.
+Two tools can change something: `send_api_request`, because it can send POST, PUT, PATCH and DELETE requests, and `create_mock_api`, because it saves a mock. The other ten only read or make links.
 
 ## What to expect
 
@@ -308,6 +309,8 @@ Local bridge (mcpServers entry):
 - **Limits.** URLs can be up to 2,048 characters, bodies up to 100 KB, and headers and query parameters up to 50 each. `send_api_request` waits up to 20 seconds for an answer and follows up to 5 redirects. `inspect_url` follows up to 10. Some chat apps cut long links short, so for a big body copy the whole link.
 - **Cloudflare's own headers.** DevConsole runs on Cloudflare, which adds `cf-ray` and `cf-cache-status` and sets `Server: cloudflare` on every request DevConsole's server sends. `send_api_request` and `inspect_url` leave those out for sites that aren't on Cloudflare, and say so, so the headers you see are the site's own. The site's real `Server` header can't be seen in that case.
 - **DNS answers from 1.1.1.1.** `dns_lookup` and `check_email_domain` ask Cloudflare's public DNS resolver, so they see what most of the internet sees, not your local network's DNS. They only read records. DKIM keys with an empty key are reported as revoked, apart from active ones, and one wildcard record that answers every selector is reported as one record.
+- **Mock APIs are saved and public.** `create_mock_api` keeps the mock on DevConsole's mock server for 7 days, or up to 30 if your assistant asks, and anyone with its address can call it. Don't let your assistant put real customer data, passwords or keys in one. Bodies are JSON or plain text, never HTML, up to 100 KB each, with up to 50 routes and 5,000 calls a day per mock, and one address can create 20 mocks a day. A spec can be up to 200,000 characters.
+- **The edit link is yours.** The mock's edit link has its key after the `#`, so only someone with the link can change or delete the mock, and it can't be shown again. Your assistant is told to give it only to you. Keep it out of code, commits and shared chats; share the base address or the docs page instead. The tool can't change a mock after creating it: open the edit link for that.
 - **Regex and code run in your browser.** The link tools run nothing on the server: the regex is matched and the code runs in your browser, and code only runs when you press Run. A link carries what your assistant put in it, so check it before you share it.
 
 ## What each tool sends
@@ -317,9 +320,10 @@ The tools on the site run in your browser. The MCP server is different: your ass
 - `send_api_request`: the whole request, headers such as Authorization and the body included, passes through DevConsole's server on its way to the API, and the response passes back through it. The API sees the request coming from DevConsole's server, not from you.
 - `open_in_api_tester`, `open_in_oauth_tester`, `open_in_regex_tester`, `open_in_javascript_playground` and `open_in_diff_checker`: the server only turns the input into a link and sends nothing. The input goes after the `#` in the link, so opening it sends nothing to any server.
 - `dns_lookup` and `check_email_domain`: the server sends only the domain name to Cloudflare's public DNS resolver.
+- `create_mock_api`: the routes your assistant sends, with their headers and bodies, are saved on DevConsole's mock server until the mock expires, and anyone with its address can call it. An OpenAPI or Postman file is turned into routes on DevConsole's server and isn't kept. To limit how many mocks one address creates each day, the mock server saves a code made from your IP address and the date, never the address itself. See [Mock Server privacy](mock-server.md#privacy).
 - `check_meta_tags`, `check_cors` and `inspect_url`: the server fetches the address your assistant names, without cookies or credentials. `check_cors` sends header names but never their values, and `inspect_url` leaves `Set-Cookie` values out.
 
-In every case, requests and responses are handled in memory, and DevConsole doesn't store or log them. See also [Privacy and data](privacy.md).
+Apart from the mock that `create_mock_api` saves, requests and responses are handled in memory, and DevConsole doesn't store or log them. See also [Privacy and data](privacy.md).
 
 ## Things to ask
 
@@ -333,6 +337,8 @@ In every case, requests and responses are handled in memory, and DevConsole does
 | Why does my blog post show no picture when I share it? Check https://example.com/blog/launch with DevConsole. | Your assistant reads the page's Open Graph and Twitter card tags, checks that og:image loads and says which tag to add or fix, with a link to a preview. |
 | My app on https://app.example.com gets a CORS error calling PUT https://api.example.com/v1/profile with an Authorization header. Check it with DevConsole. | Your assistant sends the preflight the browser would, says which Access-Control header is missing and gives you the exact headers to add. |
 | Why is http://example.com slow to load the first time? Use DevConsole to check its redirects and caching. | Your assistant follows every redirect, shows each hop with its status and time, checks the caching and compression headers and links to SecScan for a security check. |
+| Make me a DevConsole mock of GET /users and GET /users/:id with a few fake users, so my frontend can call it. | A live mock with both routes, fake names and emails that change on each call, its API docs page and an edit link for you. |
+| Here's my openapi.yaml. Turn it into a DevConsole mock API. | A mock with one route per operation, answering with the spec's examples, and a note of anything it couldn't serve. |
 | Set up DevConsole's OAuth tester for Google sign-in with my client ID 123.apps.googleusercontent.com and redirect https://localhost:3000/callback. | A link to the OAuth 2.0 tester with Google's endpoints and PKCE filled in. You sign in, paste back the redirect and get the tokens in your browser. |
 | Write a regex for US ZIP codes and open it in DevConsole's Regex Tester with a few test lines. | A link to the Regex Tester with the pattern, flags and your test lines filled in, the matches highlighted and the pattern explained token by token. |
 | Show me your fix next to my original in DevConsole's Diff Checker. | A link to the Diff Checker with both versions side by side and every added, removed and changed line marked. |
@@ -342,9 +348,10 @@ In every case, requests and responses are handled in memory, and DevConsole does
 | Use {{BASE_URL}}/health so I can run it against my staging environment. | A link that keeps the {{BASE_URL}} variable, which the API Tester fills in from your environment variables. |
 ## If the assistant doesn't use it
 
-Mention DevConsole in your request, or name the tool: `send_api_request` to get the response, `open_in_api_tester` to get a link, `dns_lookup` or `check_email_domain` for a domain, `check_meta_tags` for a link preview, `check_cors` for a CORS error, `inspect_url` for redirects or caching, `open_in_oauth_tester` for an OAuth sign-in, or `open_in_regex_tester`, `open_in_javascript_playground` or `open_in_diff_checker` for a link to that tool. Some apps also ask you to allow a tool the first time it runs.
+Mention DevConsole in your request, or name the tool: `send_api_request` to get the response, `open_in_api_tester` to get a link, `dns_lookup` or `check_email_domain` for a domain, `check_meta_tags` for a link preview, `check_cors` for a CORS error, `inspect_url` for redirects or caching, `open_in_oauth_tester` for an OAuth sign-in, `create_mock_api` for a mock API, or `open_in_regex_tester`, `open_in_javascript_playground` or `open_in_diff_checker` for a link to that tool. Some apps also ask you to allow a tool the first time it runs.
 
 ## For site operators
 
-- **Turning `send_api_request` off:** set the environment variable `MCP_SEND_API_REQUEST` to `off` in the Cloudflare Pages project (Settings, then Variables and Secrets) and redeploy. The other ten tools keep working.
-- **Rate limit:** `/mcp`, `/api/meta-tags`, `/api/cors-check` and `/api/url-inspect` are meant to share one Cloudflare WAF rate limiting rule with the API Tester proxy (`/api/cors-proxy` and `/api/proxy-pass`). The steps are in `CLOUDFLARE-PAGES-SETUP.md` in the app's repository.
+- **Turning `send_api_request` off:** set the environment variable `MCP_SEND_API_REQUEST` to `off` in the Cloudflare Pages project (Settings, then Variables and Secrets) and redeploy. The other eleven tools keep working.
+- **Turning `create_mock_api` off:** set `MCP_CREATE_MOCK` to `off` the same way. The Mock Server page keeps working.
+- **Rate limit:** `/mcp`, `/api/meta-tags`, `/api/cors-check` and `/api/url-inspect` are meant to share one Cloudflare WAF rate limiting rule with the API Tester proxy (`/api/cors-proxy` and `/api/proxy-pass`). The steps are in `CLOUDFLARE-PAGES-SETUP.md` in the app's repository. The same rule can also cover the mock server at `mock.devconsole.org`, which `create_mock_api` calls; that file shows how.

@@ -16,7 +16,7 @@
 ### Option B
 
 **Headline:** Stop Tool Switching. Start Shipping Faster.  
-**Subtext:** DevConsole combines Coder AI, API Tester, One-Time Secrets, an MCP server, and 69 daily dev utilities in a single platform.
+**Subtext:** DevConsole combines Coder AI, API Tester, a Mock Server, One-Time Secrets, an MCP server, and 69 daily dev utilities in a single platform.
 
 ## Priority Feature Callouts (Use in promos)
 
@@ -26,8 +26,10 @@
    Link: https://www.devconsole.org/api-testing
 3. **One-Time Secrets** - browser-encrypted, single-view sharing for sensitive text  
    Link: https://www.devconsole.org/one-time-secrets
-4. **MCP Server** - lets Claude, ChatGPT, Copilot, Cursor and other assistants send API requests and check DNS, email records, CORS, meta tags and redirects  
+4. **MCP Server** - lets Claude, ChatGPT, Copilot, Cursor and other assistants send API requests, create mock APIs and check DNS, email records, CORS, meta tags and redirects  
    Link: https://www.devconsole.org/mcp-server
+5. **Mock Server** - live mock REST APIs from your own routes or an OpenAPI or Postman file, with Swagger UI and Redoc docs  
+   Link: https://www.devconsole.org/mock-server
 
 ## Trust + Security Proof Points
 
@@ -55,4 +57,4 @@ Built a web app called DevConsole with 69 utilities (including Coder AI, API tes
 
 - Use the exact count, **69 utilities**, which matches the site's title and description
 - Use **"71 links in docs catalog"** when referring to this documentation set
-- For privacy wording, avoid claiming every feature is fully local: some modules call remote services (Coder AI, the API Tester proxy, the MCP server, the DNS, meta tag, CORS and URL checkers, blogs, one-time secrets and analytics)
+- For privacy wording, avoid claiming every feature is fully local: some modules call remote services (Coder AI, the API Tester proxy, the Mock Server, the MCP server, the DNS, meta tag, CORS and URL checkers, blogs, one-time secrets and analytics)

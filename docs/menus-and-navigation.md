@@ -1,6 +1,6 @@
 # Menus and Navigation
 
-![Navigation](https://img.shields.io/badge/Navigation-7%20Primary%20Tabs-blue)
+![Navigation](https://img.shields.io/badge/Navigation-8%20Primary%20Tabs-blue)
 
 ## Main tabs
 
@@ -10,9 +10,10 @@
 | 2 | Dev Tools | `/dev-tools` | Ctrl/Cmd + 2 |
 | 3 | Coder AI | `/coder-ai` | Ctrl/Cmd + 3 |
 | 4 | API Testing | `/api-testing` | Ctrl/Cmd + 4 |
-| 5 | MCP | `/mcp-server` | Ctrl/Cmd + 5 |
-| 6 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 6 |
-| 7 | Blogs | `/blogs` | Ctrl/Cmd + 7 |
+| 5 | Mock Server | `/mock-server` | Ctrl/Cmd + 5 |
+| 6 | MCP | `/mcp-server` | Ctrl/Cmd + 6 |
+| 7 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 7 |
+| 8 | Blogs | `/blogs` | Ctrl/Cmd + 8 |
 
 Some browsers reserve Ctrl/Cmd + number for switching browser tabs.
 
@@ -50,6 +51,8 @@ Older addresses such as `?tab=api-testing` redirect to the new pages. The Query 
 
 - About and Privacy: https://www.devconsole.org/about
 - Writing guidelines: https://www.devconsole.org/writing-guidelines
+- A mock's API docs: `/mock-server/docs?id=<id>` (from the API docs button on a saved mock)
+- A mock itself: `https://mock.devconsole.org/m/<id>/<path>`
 - A blog post: `/blog/<name-of-the-post>`
 - Viewing a one-time secret: `/secret` (opened from the link you receive)
 
