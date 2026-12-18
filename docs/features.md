@@ -3,7 +3,7 @@
 ![DevConsole](https://img.shields.io/badge/DevConsole-Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Utilities-69-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
 
 **Main URL:** https://www.devconsole.org
-**Last updated:** December 17, 2026
+**Last updated:** December 18, 2026
 
 ## Home
 
@@ -24,12 +24,23 @@ https://www.devconsole.org/api-testing
 - Code snippets in JavaScript, Node.js, Python, cURL, PHP, Java, Go, C# and Ruby
 - Optional CORS proxy, **on by default**, public addresses only; `localhost` and private addresses go straight from your browser (see [Privacy](privacy.md))
 
+## Mock Server
+
+https://www.devconsole.org/mock-server
+
+- Live mock REST APIs at `https://mock.devconsole.org/m/<id>`, free and with no sign-in
+- Each route sets its method, path (with `:name` parts and `*`), status, headers, JSON or text body and delay
+- Import OpenAPI 3, Swagger 2 or Postman collections; download a mock as OpenAPI JSON or a Postman collection
+- Placeholders for path and query values, fake data and repeated lists
+- An API docs page for each mock with Swagger UI (Try it out) and Redoc
+- A secret edit link instead of an account; mocks are kept 1 to 30 days and answer 5,000 calls a day. Guide: [Mock Server](mock-server.md)
+
 ## MCP Server
 
 https://www.devconsole.org/mcp-server
 
 - An [MCP](https://modelcontextprotocol.io) server at `https://www.devconsole.org/mcp` that AI assistants and editors connect to, free and with no sign-in
-- 11 tools: send API requests, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open the API Tester, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
+- 12 tools: send API requests, create live mock APIs, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open the API Tester, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
 - Setup steps for Claude, Claude Code, VS Code, GitHub Copilot, Codex, ChatGPT, Cursor, Windsurf, Zed, Gemini CLI and Cline
 - Reaches public addresses only. Guide: [MCP server](mcp-server.md)
 

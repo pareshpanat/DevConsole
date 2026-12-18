@@ -45,7 +45,7 @@ Many tools have a Share button that copies a link with your input and settings, 
 |---|---|
 | `?` | Show shortcuts |
 | Ctrl/Cmd + K | Open the command palette |
-| Ctrl/Cmd + 1 … 7 | Open the tabs from Home to Blogs |
+| Ctrl/Cmd + 1 … 8 | Open the tabs from Home to Blogs |
 
 Some browsers keep Ctrl/Cmd + number for switching browser tabs.
 

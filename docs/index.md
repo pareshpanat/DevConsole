@@ -1,6 +1,6 @@
 # DevConsole documentation
 
-**Live app:** https://www.devconsole.org · **Last updated:** December 17, 2026
+**Live app:** https://www.devconsole.org · **Last updated:** December 18, 2026
 
 ## Start here
 
@@ -15,6 +15,7 @@
 | Utilities (69) | [/dev-tools](https://www.devconsole.org/dev-tools) | [Tool reference](tools/README.md) |
 | Text Compare and documentation tools | [/dev-tools/compare](https://www.devconsole.org/dev-tools/compare) | [Compare and docs tools](compare-and-docs.md) |
 | API Tester | [/api-testing](https://www.devconsole.org/api-testing) | [API Tester](api-tester.md) |
+| Mock Server | [/mock-server](https://www.devconsole.org/mock-server) | [Mock Server](mock-server.md) |
 | Coder AI | [/coder-ai](https://www.devconsole.org/coder-ai) | [Coder AI](coder-ai.md) |
 | MCP server | [/mcp-server](https://www.devconsole.org/mcp-server) | [MCP server](mcp-server.md) |
 | Database Query Builder | [/tools/database-query-builder](https://www.devconsole.org/tools/database-query-builder) | [Query Builder](query-builder.md) |

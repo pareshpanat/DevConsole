@@ -8,7 +8,7 @@
 
 **I had a bookmark like `?tab=api-testing`.** Old addresses redirect to the new pages, so bookmarks keep working.
 
-**Where did the Query Builder tab go?** It is now one of the Data Tools, at https://www.devconsole.org/tools/database-query-builder. The old `/query-builder` address redirects there, and tab 5 is now MCP.
+**Where did the Query Builder tab go?** It is now one of the Data Tools, at https://www.devconsole.org/tools/database-query-builder. The old `/query-builder` address redirects there. Tab 5 is now Mock Server, and MCP is tab 6.
 
 ## My saved things
 
@@ -27,6 +27,16 @@
 **A copy button does nothing.** The browser may be blocking clipboard access. Select the text and copy it by hand.
 
 **My JavaScript loop froze the page.** Close the tab and reopen it; the playground has no time limit.
+
+## Mock Server
+
+**Can a mock remember a POST?** No. Each route always gives the answer you set. Add a route for each answer you want to see.
+
+**My mock answers 429.** It reached 5,000 calls today, or all mocks reached their shared daily limit. It resets at midnight UTC.
+
+**I lost the edit link.** It can't be shown again, because DevConsole keeps only a hash of its key. Make a new mock; the old one is deleted when it expires.
+
+**Can I keep a mock longer than 30 days?** No. Download it as OpenAPI JSON or a Postman collection and import it into a new mock when you need it again. More in [Mock Server](mock-server.md#troubleshooting).
 
 ## MCP server
 

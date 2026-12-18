@@ -16,13 +16,14 @@ The utility tools (formatters, encoders, generators, converters, validators and 
 | OpenAPI viewer, OAuth 2.0 tester | The requests you make, to the endpoints you enter. OAuth tester share links never include the client secret, password, codes or tokens |
 | DNS Lookup, Email Domain Checker | The domain you enter, straight from your browser to Cloudflare's public DNS resolver (1.1.1.1). DevConsole's server isn't involved |
 | Meta Tag Checker, CORS Checker, URL Inspector | The address you enter, to DevConsole's server, which fetches it for you. Public addresses only, no cookies or credentials, and only GET, HEAD and the OPTIONS preflight. The CORS Checker sends header names, never their values. Nothing is stored or logged |
+| Mock Server | The routes you save, with their headers and bodies, are kept on DevConsole's mock server until the mock expires, and anyone with its address can call it. Imports and downloads stay in your browser. The edit key stays in the link's `#` part, and only its hash is kept. A code made from your IP address and the date limits how many mocks one address creates; the address itself isn't saved. Details: [Mock Server privacy](mock-server.md#privacy) |
 | Blogs | Posts and author details you publish are public |
 | Page analytics | Google Analytics counts page views and sets cookies. A content blocker turns it off |
 | Visit count | One visit per browser session is counted, with a random visitor ID kept in your browser. Clearing site data removes it. See below |
 
 ## MCP server
 
-The [MCP server](mcp-server.md) is separate from the tools on the site, so the table above doesn't apply to it. When you connect an AI assistant, the assistant sends the server what it builds. `send_api_request` sends the whole request, headers such as Authorization and the body included, from DevConsole's server to the API, and passes the response back. The other tools send only a domain to the DNS resolver, fetch a public page or API without cookies or credentials, or turn their input into a link without sending anything. Requests and responses are handled in memory and aren't stored or logged. Details: [What each tool sends](mcp-server.md#what-each-tool-sends).
+The [MCP server](mcp-server.md) is separate from the tools on the site, so the table above doesn't apply to it. When you connect an AI assistant, the assistant sends the server what it builds. `send_api_request` sends the whole request, headers such as Authorization and the body included, from DevConsole's server to the API, and passes the response back. `create_mock_api` saves the mock your assistant describes on DevConsole's mock server, as the Mock Server page does, and an OpenAPI or Postman file it sends is read on the server and not kept. The other tools send only a domain to the DNS resolver, fetch a public page or API without cookies or credentials, or turn their input into a link without sending anything. Apart from the mock, requests and responses are handled in memory and aren't stored or logged. Details: [What each tool sends](mcp-server.md#what-each-tool-sends).
 
 ## Visit count
 
