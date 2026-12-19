@@ -34,6 +34,7 @@ Sends the same request many times, with the number of requests and concurrency y
 ## Saving, importing and sharing
 
 - Save requests into collections, and pick a folder for each one when you save it. They are stored in your browser.
+- On your first visit, a **Test collection** folder is there with Test GET, Test POST, Test PUT and Test DELETE requests to a free test API, so you can try API Studio right away. Delete it whenever you like, and it won't come back.
 - The collections panel on the left works like the Coder AI chat list: search it, open a request with a click, and move it to another folder or delete it from its menu.
 - **Import** a Postman collection, a cURL command or an OpenAPI specification. A Postman collection keeps its folders and its variables. An import adds to what you have and never removes anything.
 - **Export** saves your collections as a Postman v2.1 collection that Postman can open. Variables stay as `{{NAME}}`, so their values aren't written into the file.
