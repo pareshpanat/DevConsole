@@ -10,7 +10,7 @@
 - Search all tools, or paste a value (JWT, JSON, timestamp, date, color, UUID, cron, SQL, HTML, XML, URL, Base64 or cURL) and press Enter to open the matching tool
 - Popular tools, recently used tools and favorites
 
-## API Tester
+## API Studio
 
 https://www.devconsole.org/api-testing
 
@@ -40,7 +40,7 @@ https://www.devconsole.org/mock-server
 https://www.devconsole.org/mcp-server
 
 - An [MCP](https://modelcontextprotocol.io) server at `https://www.devconsole.org/mcp` that AI assistants and editors connect to, free and with no sign-in
-- 12 tools: send API requests, create live mock APIs, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open the API Tester, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
+- 12 tools: send API requests, create live mock APIs, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open API Studio, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
 - Setup steps for Claude, Claude Code, VS Code, GitHub Copilot, Codex, ChatGPT, Cursor, Windsurf, Zed, Gemini CLI and Cline
 - Reaches public addresses only. Guide: [MCP server](mcp-server.md)
 

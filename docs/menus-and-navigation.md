@@ -9,7 +9,7 @@
 | 1 | Home | `/` | Ctrl/Cmd + 1 |
 | 2 | Dev Tools | `/dev-tools` | Ctrl/Cmd + 2 |
 | 3 | Coder AI | `/coder-ai` | Ctrl/Cmd + 3 |
-| 4 | API Testing | `/api-testing` | Ctrl/Cmd + 4 |
+| 4 | API Studio | `/api-testing` | Ctrl/Cmd + 4 |
 | 5 | Mock Server | `/mock-server` | Ctrl/Cmd + 5 |
 | 6 | MCP | `/mcp-server` | Ctrl/Cmd + 6 |
 | 7 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 7 |
@@ -36,6 +36,7 @@ Older addresses such as `?tab=api-testing` redirect to the new pages. The Query 
 ## Header
 
 - Keyboard shortcuts (desktop; press `?`)
+- Full screen: hides the header and footer so the page has the whole window. Press Esc or the button in the top right corner to leave it. Coder AI and API Studio have their own Full screen button in their toolbar.
 - About
 - Settings: theme, editor font size, animations, and export, import or clear your data
 - Apps menu

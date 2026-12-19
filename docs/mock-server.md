@@ -30,7 +30,7 @@ You get a base address such as `https://mock.devconsole.org/m/k3f9x2a7q1zp`, wit
 curl https://mock.devconsole.org/m/k3f9x2a7q1zp/users/42
 ```
 
-Each route also has an **Open in API Tester** button that opens the request in the [API Tester](api-tester.md).
+Each route also has an **Open in API Studio** button that opens the request in the [API Studio](api-tester.md).
 
 You also get an **edit link**. Keep it somewhere safe, because it can't be shown again. See [Edit or delete a mock](#edit-or-delete-a-mock).
 
@@ -114,7 +114,7 @@ The docs page is safe to share: it can't change the mock. The OpenAPI file itsel
 
 ## Download as OpenAPI or Postman
 
-On a saved mock, **OpenAPI JSON** downloads an OpenAPI 3 file, and **Postman collection** downloads a collection with each route's answer saved as an example. You can import either file again later to start a new mock, or open the collection in Postman or the [API Tester](api-tester.md).
+On a saved mock, **OpenAPI JSON** downloads an OpenAPI 3 file, and **Postman collection** downloads a collection with each route's answer saved as an example. You can import either file again later to start a new mock, or open the collection in Postman or the [API Studio](api-tester.md).
 
 The docs page and the downloads show the mock as it was last saved, so press **Save changes** first if you've edited it.
 

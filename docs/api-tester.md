@@ -1,8 +1,8 @@
-# API Tester
+# API Studio
 
 https://www.devconsole.org/api-testing
 
-Send REST and GraphQL requests, check the responses and keep the requests you use often.
+Send REST and GraphQL requests, check the responses and keep the requests you use often. API Studio was called API Tester until December 2026. Its address is still `/api-testing`, so old links and shared requests keep working.
 
 ## Send your first request
 
@@ -33,9 +33,12 @@ Sends the same request many times, with the number of requests and concurrency y
 
 ## Saving, importing and sharing
 
-- Save requests into collections (folders). They are stored in your browser.
-- **Import** a Postman collection, a cURL command or an OpenAPI specification.
-- **Export** as a Postman collection.
+- Save requests into collections, and pick a folder for each one when you save it. They are stored in your browser.
+- The collections panel on the left works like the Coder AI chat list: search it, open a request with a click, and move it to another folder or delete it from its menu.
+- **Import** a Postman collection, a cURL command or an OpenAPI specification. A Postman collection keeps its folders and its variables. An import adds to what you have and never removes anything.
+- **Export** saves your collections as a Postman v2.1 collection that Postman can open. Variables stay as `{{NAME}}`, so their values aren't written into the file.
+- Environments can be exported and imported too, as Postman environment files.
+- **Full screen** in the toolbar gives API Studio the whole window. Press Esc to leave it. If a menu or dialog is open, Esc closes that first.
 - **Share** creates a link containing the request. Check it for tokens and passwords before sending it to anyone.
 - **Code snippets** in JavaScript, Node.js, Python, cURL, PHP, Java, Go, C# and Ruby.
 
