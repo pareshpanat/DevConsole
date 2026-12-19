@@ -16,7 +16,7 @@
 
 **My older Coder AI chats are gone.** Coder AI keeps your 20 newest chats, each for 7 days after its last message. Export a chat to keep it longer.
 
-**How do I move to another computer?** Export from Dev Tools (favorites and collections), Settings, the API Tester or Coder AI, and import or keep the files there.
+**How do I move to another computer?** Export from Dev Tools (favorites and collections), Settings, API Studio or Coder AI, and import or keep the files there.
 
 ## Tools
 
@@ -44,9 +44,9 @@
 
 **My assistant doesn't use DevConsole.** Mention DevConsole in your request, or name the tool, such as `send_api_request` or `dns_lookup`. See [If the assistant doesn't use it](mcp-server.md#if-the-assistant-doesnt-use-it).
 
-**It can't reach my local API.** The server only reaches public addresses. Ask for an API Tester link instead (`open_in_api_tester`); the API Tester sends requests to `localhost` from your browser.
+**It can't reach my local API.** The server only reaches public addresses. Ask for an API Studio link instead (`open_in_api_tester`); API Studio sends requests to `localhost` from your browser.
 
-## API Tester
+## API Studio
 
 See [the troubleshooting table](api-tester.md#troubleshooting).
 

@@ -73,7 +73,7 @@ Every HTTP status code from 1xx to 5xx explained, with common causes and fixes f
 
 **Open it:** https://www.devconsole.org/tools/http-status-codes
 
-The codes people run into most come with their usual causes and what to do about them. Type a code, a class such as `5xx` or a word such as `timeout` in the box to jump to the right entry. Every code has its own link, such as `/tools/http-status-codes#429`, and the API Tester links each response's status here.
+The codes people run into most come with their usual causes and what to do about them. Type a code, a class such as `5xx` or a word such as `timeout` in the box to jump to the right entry. Every code has its own link, such as `/tools/http-status-codes#429`, and API Studio links each response's status here.
 
 **What is the difference between 401 and 403?** 401 means the server doesn't know who you are: the credentials are missing, wrong or expired, and sending valid ones may work. 403 means it knows, or doesn't care, and still says no, so logging in again won't help.
 

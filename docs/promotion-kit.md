@@ -16,13 +16,13 @@
 ### Option B
 
 **Headline:** Stop Tool Switching. Start Shipping Faster.  
-**Subtext:** DevConsole combines Coder AI, API Tester, a Mock Server, One-Time Secrets, an MCP server, and 69 daily dev utilities in a single platform.
+**Subtext:** DevConsole combines Coder AI, API Studio, a Mock Server, One-Time Secrets, an MCP server, and 69 daily dev utilities in a single platform.
 
 ## Priority Feature Callouts (Use in promos)
 
 1. **Coder AI** - coding help, code generation, conversation export, 7-day share links  
    Link: https://www.devconsole.org/coder-ai
-2. **API Tester** - REST/GraphQL, auth, tests, performance mode, code snippets  
+2. **API Studio** - REST/GraphQL, auth, tests, performance mode, code snippets  
    Link: https://www.devconsole.org/api-testing
 3. **One-Time Secrets** - browser-encrypted, single-view sharing for sensitive text  
    Link: https://www.devconsole.org/one-time-secrets
@@ -41,7 +41,7 @@
 
 ### LinkedIn / X Post 1
 
-DevConsole is live: 69 developer utilities in one web app, including Coder AI, API Tester, One-Time Secrets, and an MCP server for your AI assistant.  
+DevConsole is live: 69 developer utilities in one web app, including Coder AI, API Studio, One-Time Secrets, and an MCP server for your AI assistant.  
 Try it: https://www.devconsole.org
 
 ### LinkedIn / X Post 2
@@ -57,4 +57,4 @@ Built a web app called DevConsole with 69 utilities (including Coder AI, API tes
 
 - Use the exact count, **69 utilities**, which matches the site's title and description
 - Use **"71 links in docs catalog"** when referring to this documentation set
-- For privacy wording, avoid claiming every feature is fully local: some modules call remote services (Coder AI, the API Tester proxy, the Mock Server, the MCP server, the DNS, meta tag, CORS and URL checkers, blogs, one-time secrets and analytics)
+- For privacy wording, avoid claiming every feature is fully local: some modules call remote services (Coder AI, API Studio proxy, the Mock Server, the MCP server, the DNS, meta tag, CORS and URL checkers, blogs, one-time secrets and analytics)

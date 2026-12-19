@@ -13,7 +13,7 @@ The search box on the home page recognises what you paste. Press Enter and the m
 | A Unix timestamp or date | Timestamp Converter |
 | A cron expression | Cron Parser |
 | SQL, XML or a URL | The matching formatter or URL tool |
-| A cURL command | API Tester |
+| A cURL command | API Studio |
 
 You can also just type a tool's name.
 
@@ -25,7 +25,7 @@ You can also just type a tool's name.
 
 ## Favorites and collections
 
-On the Dev Tools page, the star on a card marks a favorite. Favorites come first in the list and appear on the home page next to your recently used tools. **Collections** lets you group tools, for example per project. **Export** saves favorites and collections to a file, and **Import** loads it in another browser.
+On the Dev Tools page, the star on a card marks a favorite. Favorites come first in the list and appear on the home page next to your recently used tools. **Collections** lets you group tools, for example per project: name a collection, then add tools to it with **Add a tool**, and open them from the Quick Access panel. **Export** saves favorites and collections to a file, and **Import** adds that file's favorites and collections to the ones you have. A file that isn't a Dev Tools export is refused and changes nothing.
 
 ## Where your data is kept
 
@@ -33,7 +33,7 @@ Favorites, saved API requests, environment variables, Coder AI history, settings
 
 - they don't follow you to another computer or browser;
 - clearing site data deletes them;
-- use the export options (Settings, Dev Tools, API Tester, Coder AI) to keep a copy;
+- use the export options (Settings, Dev Tools, API Studio, Coder AI) to keep a copy;
 - Coder AI keeps only your 20 newest chats, each for 7 days after its last message.
 
 ## Share links
