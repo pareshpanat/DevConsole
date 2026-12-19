@@ -44,6 +44,8 @@ You also get an **edit link**. Keep it somewhere safe, because it can't be shown
 | Body | JSON or text, up to 100 KB. It can use [placeholders](#placeholders) |
 | Delay | 0 to 10,000 milliseconds before the answer, to test loading states and timeouts |
 
+The **Full screen** button in the Mock Server bar at the top of the page gives the editor the whole window. Press Esc or the same button to go back.
+
 ## Paths
 
 - A plain path such as `/users` matches only `/users`.

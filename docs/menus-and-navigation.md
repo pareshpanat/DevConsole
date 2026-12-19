@@ -36,7 +36,6 @@ Older addresses such as `?tab=api-testing` redirect to the new pages. The Query 
 ## Header
 
 - Keyboard shortcuts (desktop; press `?`)
-- Full screen: hides the header and footer so the page has the whole window. Press Esc or the button in the top right corner to leave it. Coder AI and API Studio have their own Full screen button in their toolbar.
 - About
 - Settings: theme, editor font size, animations, and export, import or clear your data
 - Apps menu
