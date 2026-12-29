@@ -1,9 +1,9 @@
 # Feature Overview
 
-![DevConsole](https://img.shields.io/badge/DevConsole-Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Utilities-69-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
+![DevConsole](https://img.shields.io/badge/DevConsole-Developer%20Toolkit-111827) ![Tools](https://img.shields.io/badge/Utilities-70-2563eb) ![Free](https://img.shields.io/badge/Pricing-Free-16a34a)
 
 **Main URL:** https://www.devconsole.org
-**Last updated:** December 18, 2026
+**Last updated:** December 29, 2026
 
 ## Home
 
@@ -35,12 +35,22 @@ https://www.devconsole.org/mock-server
 - An API docs page for each mock with Swagger UI (Try it out) and Redoc
 - A secret edit link instead of an account; mocks are kept 1 to 30 days and answer 5,000 calls a day. Guide: [Mock Server](mock-server.md)
 
+## Diagrams
+
+https://www.devconsole.org/diagrams
+
+- Shape sets for flowcharts, architecture, UML, ERD, BPMN with swimlanes, networks and cloud services
+- Official AWS and Azure architecture icons built in, and your own SVG or PNG icons
+- Seven templates, undo and redo, full screen
+- Import Mermaid (flowchart, ER, class), SQL `CREATE TABLE` or draw.io
+- Share by link, download SVG or PNG, or save a diagram file. Guide: [Diagrams](diagrams.md)
+
 ## MCP Server
 
 https://www.devconsole.org/mcp-server
 
 - An [MCP](https://modelcontextprotocol.io) server at `https://www.devconsole.org/mcp` that AI assistants and editors connect to, free and with no sign-in
-- 12 tools: send API requests, create live mock APIs, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open API Studio, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
+- 13 tools: send API requests, create live mock APIs, draw diagrams, look up DNS, check a domain's email setup, meta tags, CORS and a URL's redirects and caching, and open API Studio, OAuth 2.0 tester, Regex Tester, JavaScript Playground and Diff Checker filled in
 - Setup steps for Claude, Claude Code, VS Code, GitHub Copilot, Codex, ChatGPT, Cursor, Windsurf, Zed, Gemini CLI and Cline
 - Reaches public addresses only. Guide: [MCP server](mcp-server.md)
 
@@ -91,22 +101,24 @@ https://www.devconsole.org/blogs
 - Write posts in a Markdown editor with a toolbar, shortcuts, focus mode, and Write, Split or Preview views
 - Drafts save automatically in your browser
 - Each post has its own address and link preview
+- Authors who verify their email get a badge next to their name
 
-## Tool catalog (71 links)
+## Tool catalog (72 links)
 
 For how each tool behaves and its limits, see the [tool reference](tools/README.md).
 
-69 utilities plus Text Compare and Documentation Tools (listed above).
+70 utilities plus Text Compare and Documentation Tools (listed above).
 
-[Security](#security-10) · [Formatters](#formatters-5) · [Converters](#converters-13) · [Encoders](#encoders-3) · [Generators](#generators-6) · [Text Tools](#text-tools-6) · [Development](#development-12) · [Design](#design-5) · [Data Tools](#data-tools-6) · [Validators](#validators-3)
+[Security](#security-11) · [Formatters](#formatters-5) · [Converters](#converters-13) · [Encoders](#encoders-3) · [Generators](#generators-6) · [Text Tools](#text-tools-6) · [Development](#development-12) · [Design](#design-5) · [Data Tools](#data-tools-6) · [Validators](#validators-3)
 
-### Security (10)
+### Security (11)
 
 | Tool | What it does |
 |---|---|
 | [AES Encryption](https://www.devconsole.org/tools/aes-encryption) | Encrypt and decrypt text with AES-256-GCM |
 | [Basic Auth Generator](https://www.devconsole.org/tools/basic-auth-header-generator) | Generate Basic Auth headers |
 | [Certificate Decoder](https://www.devconsole.org/tools/certificate-decoder) | Decode SSL/TLS certificates |
+| [Certificate Generator](https://www.devconsole.org/tools/certificate-generator) | Make key pairs, self-signed certificates and signing requests |
 | [Hash Generator](https://www.devconsole.org/tools/hash-generator) | Generate MD5, SHA-1, SHA-256, SHA-512 hashes |
 | [JWT Decoder](https://www.devconsole.org/tools/jwt-decoder) | Decode and inspect JSON Web Tokens |
 | [JWT Generator](https://www.devconsole.org/tools/jwt-generator) | Generate signed JSON Web Tokens |

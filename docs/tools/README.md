@@ -1,6 +1,6 @@
 # Tool reference
 
-All 69 utilities by category. Each entry says what the tool does, how it behaves and where its limits are. [Back to the docs hub](../index.md)
+All 70 utilities by category. Each entry says what the tool does, how it behaves and where its limits are. [Back to the docs hub](../index.md)
 
 ## [Formatters](formatters.md)
 
@@ -64,6 +64,7 @@ All 69 utilities by category. Each entry says what the tool does, how it behaves
 | [Hash and HMAC Generator](security.md#hash-and-hmac-generator) | Hash text with MD5, SHA-1, SHA-256, SHA-384 or SHA-512, or compute an HMAC with a secret, as hex or Base64. | [Open](https://www.devconsole.org/tools/hash-generator) |
 | [AES Text Encryption](security.md#aes-text-encryption) | Encrypt text with AES-256-GCM and a passphrase, entirely in your browser. | [Open](https://www.devconsole.org/tools/aes-encryption) |
 | [SSL Certificate Decoder](security.md#ssl-certificate-decoder) | Read the subject, issuer, expiry, alternative names, key and fingerprints of a PEM certificate. | [Open](https://www.devconsole.org/tools/certificate-decoder) |
+| [Certificate, CSR and Key Pair Generator](security.md#certificate-csr-and-key-pair-generator) | Make RSA or elliptic curve key pairs, self-signed certificates and certificate signing requests in your browser. | [Open](https://www.devconsole.org/tools/certificate-generator) |
 | [Basic Auth Header Generator](security.md#basic-auth-header-generator) | Create the Authorization: Basic header for a username and password. | [Open](https://www.devconsole.org/tools/basic-auth-header-generator) |
 | [Password Generator](security.md#password-generator) | Generate strong random passwords from 4 to 64 characters using your browser's cryptographic random source. | [Open](https://www.devconsole.org/tools/password-generator) |
 | [Password Strength Checker](security.md#password-strength-checker) | Check a password against length and character rules. It is analysed in your browser only. | [Open](https://www.devconsole.org/tools/password-strength-checker) |

@@ -10,13 +10,13 @@
 
 ### Option A
 
-**Headline:** DevConsole: 69 Developer Utilities in One Web App  
+**Headline:** DevConsole: 70 Developer Utilities in One Web App  
 **Subtext:** Build, test, secure, and debug faster with API testing, Coder AI, database query builders, and one-click utilities.
 
 ### Option B
 
 **Headline:** Stop Tool Switching. Start Shipping Faster.  
-**Subtext:** DevConsole combines Coder AI, API Studio, a Mock Server, One-Time Secrets, an MCP server, and 69 daily dev utilities in a single platform.
+**Subtext:** DevConsole combines Coder AI, API Studio, a Mock Server, a diagram editor, One-Time Secrets, an MCP server, and 70 daily dev utilities in a single platform.
 
 ## Priority Feature Callouts (Use in promos)
 
@@ -31,6 +31,9 @@
 5. **Mock Server** - live mock REST APIs from your own routes or an OpenAPI or Postman file, with Swagger UI and Redoc docs  
    Link: https://www.devconsole.org/mock-server
 
+6. **Diagrams** - flowcharts, architecture and database diagrams with AWS and Azure icons, Mermaid, SQL and draw.io import, share links and SVG or PNG download  
+   Link: https://www.devconsole.org/diagrams
+
 ## Trust + Security Proof Points
 
 - SSL Labs badge reference: https://www.ssllabs.com/ssltest/analyze.html?d=www.devconsole.org&latest
@@ -41,7 +44,7 @@
 
 ### LinkedIn / X Post 1
 
-DevConsole is live: 69 developer utilities in one web app, including Coder AI, API Studio, One-Time Secrets, and an MCP server for your AI assistant.  
+DevConsole is live: 70 developer utilities in one web app, including Coder AI, API Studio, One-Time Secrets, and an MCP server for your AI assistant.  
 Try it: https://www.devconsole.org
 
 ### LinkedIn / X Post 2
@@ -51,10 +54,10 @@ https://www.devconsole.org
 
 ### Community Post (Discord/Reddit)
 
-Built a web app called DevConsole with 69 utilities (including Coder AI, API testing, one-time secret links, and an MCP server for AI assistants). Looking for product feedback from developers: https://www.devconsole.org
+Built a web app called DevConsole with 70 utilities (including Coder AI, API testing, one-time secret links, and an MCP server for AI assistants). Looking for product feedback from developers: https://www.devconsole.org
 
 ## Accuracy Guidance
 
-- Use the exact count, **69 utilities**, which matches the site's title and description
-- Use **"71 links in docs catalog"** when referring to this documentation set
+- Use the exact count, **70 utilities**, which matches the site's title and description
+- Use **"72 links in docs catalog"** when referring to this documentation set
 - For privacy wording, avoid claiming every feature is fully local: some modules call remote services (Coder AI, API Studio proxy, the Mock Server, the MCP server, the DNS, meta tag, CORS and URL checkers, blogs, one-time secrets and analytics)
