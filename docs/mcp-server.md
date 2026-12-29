@@ -2,13 +2,13 @@
 
 https://www.devconsole.org/mcp-server
 
-DevConsole has an [MCP](https://modelcontextprotocol.io) server that AI assistants and code editors can connect to. Once it's connected, your assistant can send API requests and read the responses, create live mock APIs, look up DNS records, check a domain's email setup, a page's meta tags, an API's CORS headers and a URL's redirects and caching, and hand you links that open API Studio, OAuth 2.0 tester, Regex Tester, JavaScript Playground or Diff Checker with everything filled in.
+DevConsole has an [MCP](https://modelcontextprotocol.io) server that AI assistants and code editors can connect to. Once it's connected, your assistant can send API requests and read the responses, create live mock APIs, look up DNS records, check a domain's email setup, a page's meta tags, an API's CORS headers and a URL's redirects and caching, and hand you links that open API Studio, OAuth 2.0 tester, Regex Tester, JavaScript Playground, Diff Checker or the diagram editor with everything filled in.
 
 It's free and needs no account or API key. [Docs hub](index.md)
 
 - [Address](#address)
 - [Connect your assistant](#connect-your-assistant)
-- [The 12 tools](#the-12-tools)
+- [The 13 tools](#the-13-tools)
 - [What to expect](#what-to-expect)
 - [What each tool sends](#what-each-tool-sends)
 - [Things to ask](#things-to-ask)
@@ -124,7 +124,9 @@ MCP configuration:
         "open_in_oauth_tester",
         "open_in_regex_tester",
         "open_in_javascript_playground",
-        "open_in_diff_checker"
+        "open_in_diff_checker",
+        "open_in_diagram_editor",
+        "create_mock_api"
       ]
     }
   }
@@ -281,7 +283,7 @@ Local bridge (mcpServers entry):
   }
 }
 ```
-## The 12 tools
+## The 13 tools
 
 | Tool | What it does | Sends a request from DevConsole's server? |
 |---|---|---|
@@ -297,8 +299,9 @@ Local bridge (mcpServers entry):
 | `open_in_regex_tester` | Gives you a link to the [Regex Tester](tools/development.md#regex-tester) with a pattern, flags, test text and replacement filled in. | No |
 | `open_in_javascript_playground` | Gives you a link to the [JavaScript Playground](tools/development.md#javascript-playground) with code filled in. | No |
 | `open_in_diff_checker` | Gives you a link to the [Diff Checker](tools/text-tools.md#diff-checker) with two versions of a text side by side. | No |
+| `open_in_diagram_editor` | Gives you a link that opens the [diagram editor](diagrams.md) with a Mermaid flowchart, ER or class diagram, or SQL `CREATE TABLE` statements, drawn and ready to edit. | No |
 
-Two tools can change something: `send_api_request`, because it can send POST, PUT, PATCH and DELETE requests, and `create_mock_api`, because it saves a mock. The other ten only read or make links.
+Two tools can change something: `send_api_request`, because it can send POST, PUT, PATCH and DELETE requests, and `create_mock_api`, because it saves a mock. The other eleven only read or make links.
 
 ## What to expect
 
@@ -318,7 +321,7 @@ Two tools can change something: `send_api_request`, because it can send POST, PU
 The tools on the site run in your browser. The MCP server is different: your assistant sends it what it builds.
 
 - `send_api_request`: the whole request, headers such as Authorization and the body included, passes through DevConsole's server on its way to the API, and the response passes back through it. The API sees the request coming from DevConsole's server, not from you.
-- `open_in_api_tester`, `open_in_oauth_tester`, `open_in_regex_tester`, `open_in_javascript_playground` and `open_in_diff_checker`: the server only turns the input into a link and sends nothing. The input goes after the `#` in the link, so opening it sends nothing to any server.
+- `open_in_api_tester`, `open_in_oauth_tester`, `open_in_regex_tester`, `open_in_javascript_playground`, `open_in_diff_checker` and `open_in_diagram_editor`: the server only turns the input into a link and sends nothing. For a diagram it first reads the text to check that it can be drawn, and keeps nothing. The input goes after the `#` in the link, so opening it sends nothing to any server.
 - `dns_lookup` and `check_email_domain`: the server sends only the domain name to Cloudflare's public DNS resolver.
 - `create_mock_api`: the routes your assistant sends, with their headers and bodies, are saved on DevConsole's mock server until the mock expires, and anyone with its address can call it. An OpenAPI or Postman file is turned into routes on DevConsole's server and isn't kept. To limit how many mocks one address creates each day, the mock server saves a code made from your IP address and the date, never the address itself. See [Mock Server privacy](mock-server.md#privacy).
 - `check_meta_tags`, `check_cors` and `inspect_url`: the server fetches the address your assistant names, without cookies or credentials. `check_cors` sends header names but never their values, and `inspect_url` leaves `Set-Cookie` values out.
@@ -343,15 +346,16 @@ Apart from the mock that `create_mock_api` saves, requests and responses are han
 | Write a regex for US ZIP codes and open it in DevConsole's Regex Tester with a few test lines. | A link to the Regex Tester with the pattern, flags and your test lines filled in, the matches highlighted and the pattern explained token by token. |
 | Show me your fix next to my original in DevConsole's Diff Checker. | A link to the Diff Checker with both versions side by side and every added, removed and changed line marked. |
 | Give me that debounce function as a DevConsole Playground link so I can run it. | A link to the JavaScript Playground with the code filled in. It runs in a sandbox in your browser when you press Run. |
+| Draw a DevConsole diagram of a web app that calls an API, which reads a database. | A link that opens the diagram in the editor, where you can move and rename shapes and download it. |
 | Turn this cURL command into a DevConsole API Studio link: curl -H "Accept: application/json" https://api.github.com/repos/vercel/next.js | The same request in API Studio, with the header and URL split into their own fields. |
 | Give me a GET for https://api.example.com/orders with status=open and limit=20 as query parameters. | A link with each query parameter on its own row, ready to change before you send. |
 | Use {{BASE_URL}}/health so I can run it against my staging environment. | A link that keeps the {{BASE_URL}} variable, which API Studio fills in from your environment variables. |
 ## If the assistant doesn't use it
 
-Mention DevConsole in your request, or name the tool: `send_api_request` to get the response, `open_in_api_tester` to get a link, `dns_lookup` or `check_email_domain` for a domain, `check_meta_tags` for a link preview, `check_cors` for a CORS error, `inspect_url` for redirects or caching, `open_in_oauth_tester` for an OAuth sign-in, `create_mock_api` for a mock API, or `open_in_regex_tester`, `open_in_javascript_playground` or `open_in_diff_checker` for a link to that tool. Some apps also ask you to allow a tool the first time it runs.
+Mention DevConsole in your request, or name the tool: `send_api_request` to get the response, `open_in_api_tester` to get a link, `dns_lookup` or `check_email_domain` for a domain, `check_meta_tags` for a link preview, `check_cors` for a CORS error, `inspect_url` for redirects or caching, `open_in_oauth_tester` for an OAuth sign-in, `create_mock_api` for a mock API, `open_in_diagram_editor` for a diagram, or `open_in_regex_tester`, `open_in_javascript_playground` or `open_in_diff_checker` for a link to that tool. Some apps also ask you to allow a tool the first time it runs.
 
 ## For site operators
 
-- **Turning `send_api_request` off:** set the environment variable `MCP_SEND_API_REQUEST` to `off` in the Cloudflare Pages project (Settings, then Variables and Secrets) and redeploy. The other eleven tools keep working.
+- **Turning `send_api_request` off:** set the environment variable `MCP_SEND_API_REQUEST` to `off` in the Cloudflare Pages project (Settings, then Variables and Secrets) and redeploy. The other twelve tools keep working.
 - **Turning `create_mock_api` off:** set `MCP_CREATE_MOCK` to `off` the same way. The Mock Server page keeps working.
 - **Rate limit:** `/mcp`, `/api/meta-tags`, `/api/cors-check` and `/api/url-inspect` are meant to share one Cloudflare WAF rate limiting rule with API Studio proxy (`/api/cors-proxy` and `/api/proxy-pass`). The steps are in `CLOUDFLARE-PAGES-SETUP.md` in the app's repository. The same rule can also cover the mock server at `mock.devconsole.org`, which `create_mock_api` calls; that file shows how.

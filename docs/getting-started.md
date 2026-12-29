@@ -29,16 +29,16 @@ On the Dev Tools page, the star on a card marks a favorite. Favorites come first
 
 ## Where your data is kept
 
-Favorites, saved API requests, environment variables, Coder AI history, settings and blog drafts are stored in your browser. That means:
+Favorites, saved API requests, environment variables, your diagram and the icons you add to it, Coder AI history, settings and blog drafts are stored in your browser. That means:
 
 - they don't follow you to another computer or browser;
 - clearing site data deletes them;
-- use the export options (Settings, Dev Tools, API Studio, Coder AI) to keep a copy;
+- use the export options (Settings, Dev Tools, API Studio, Coder AI) or a diagram's **Save** button to keep a copy;
 - Coder AI keeps only your 20 newest chats, each for 7 days after its last message.
 
 ## Share links
 
-Many tools have a Share button that copies a link with your input and settings, for example the Regex Tester, JavaScript Playground, Diff Checker, JSON Formatter and OAuth 2.0 tester. They go after the `#` in the address, so opening the link sends them to no server, DevConsole's included, but anyone with the link can read them. Check a link for tokens and passwords before you send it. OAuth 2.0 tester links never include the client secret, password, codes or tokens.
+Many tools have a Share button that copies a link with your input and settings, for example the Regex Tester, JavaScript Playground, Diff Checker, JSON Formatter, OAuth 2.0 tester and [Diagrams](diagrams.md). They go after the `#` in the address, so opening the link sends them to no server, DevConsole's included, but anyone with the link can read them. Check a link for tokens and passwords before you send it. OAuth 2.0 tester links never include the client secret, password, codes or tokens.
 
 Coder AI's Share button works differently: it saves an encrypted copy of the chat on DevConsole's Coder AI service for 7 days, and the key stays after the `#`. See [Sharing a chat](coder-ai.md#sharing-a-chat).
 
@@ -48,7 +48,7 @@ Coder AI's Share button works differently: it saves an encrypted copy of the cha
 |---|---|
 | `?` | Show shortcuts |
 | Ctrl/Cmd + K | Open the command palette |
-| Ctrl/Cmd + 1 … 8 | Open the tabs from Home to Blogs |
+| Ctrl/Cmd + 1 … 9 | Open the tabs from Home to Blogs |
 
 Some browsers keep Ctrl/Cmd + number for switching browser tabs.
 

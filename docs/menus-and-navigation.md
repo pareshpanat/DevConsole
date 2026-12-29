@@ -1,6 +1,6 @@
 # Menus and Navigation
 
-![Navigation](https://img.shields.io/badge/Navigation-8%20Primary%20Tabs-blue)
+![Navigation](https://img.shields.io/badge/Navigation-9%20Primary%20Tabs-blue)
 
 ## Main tabs
 
@@ -12,8 +12,9 @@
 | 4 | API Studio | `/api-testing` | Ctrl/Cmd + 4 |
 | 5 | Mock Server | `/mock-server` | Ctrl/Cmd + 5 |
 | 6 | MCP | `/mcp-server` | Ctrl/Cmd + 6 |
-| 7 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 7 |
-| 8 | Blogs | `/blogs` | Ctrl/Cmd + 8 |
+| 7 | Diagrams | `/diagrams` | Ctrl/Cmd + 7 |
+| 8 | Secrets | `/one-time-secrets` | Ctrl/Cmd + 8 |
+| 9 | Blogs | `/blogs` | Ctrl/Cmd + 9 |
 
 Some browsers reserve Ctrl/Cmd + number for switching browser tabs.
 
@@ -58,4 +59,4 @@ Older addresses such as `?tab=api-testing` redirect to the new pages. The Query 
 
 ## Footer
 
-About, Writing guidelines, MCP server, Privacy and Contact (contact@devconsole.org).
+About, Writing guidelines, MCP server, Privacy, Cookie settings (switch Google Analytics on or off) and Contact (contact@devconsole.org).

@@ -4,7 +4,7 @@ The full statement is on the site: https://www.devconsole.org/about#privacy
 
 ## Stays in your browser
 
-The utility tools (formatters, encoders, generators, converters, validators and so on) and Text Compare process your input on your device.
+The utility tools (formatters, encoders, generators, converters, validators and so on) and Text Compare process your input on your device. So do [Diagrams](diagrams.md#privacy): the canvas, imports, images and your own icons stay in your browser, and a share link holds the diagram after the `#`.
 
 ## Leaves your browser
 
@@ -17,8 +17,9 @@ The utility tools (formatters, encoders, generators, converters, validators and 
 | DNS Lookup, Email Domain Checker | The domain you enter, straight from your browser to Cloudflare's public DNS resolver (1.1.1.1). DevConsole's server isn't involved |
 | Meta Tag Checker, CORS Checker, URL Inspector | The address you enter, to DevConsole's server, which fetches it for you. Public addresses only, no cookies or credentials, and only GET, HEAD and the OPTIONS preflight. The CORS Checker sends header names, never their values. Nothing is stored or logged |
 | Mock Server | The routes you save, with their headers and bodies, are kept on DevConsole's mock server until the mock expires, and anyone with its address can call it. Imports and downloads stay in your browser. The edit key stays in the link's `#` part, and only its hash is kept. A code made from your IP address and the date limits how many mocks one address creates; the address itself isn't saved. Details: [Mock Server privacy](mock-server.md#privacy) |
-| Blogs | Posts and author details you publish are public |
-| Page analytics | Google Analytics counts page views and sets cookies. A content blocker turns it off |
+| Blogs | Posts, your name, photo and LinkedIn link are public. An email address, if you give one, is used to verify it and to tell you about your post, and isn't shown |
+| Page analytics | Nothing unless you allow it. If you do, Google Analytics counts page views and sets cookies; it never receives what you type into a tool. Change your choice with **Cookie settings** at the bottom of any page |
+| Footer badges | The badge images load from the sites they belong to, which receive your IP address and browser details, as with any image |
 | Visit count | One visit per browser session is counted, with a random visitor ID kept in your browser. Clearing site data removes it. See below |
 
 ## MCP server
@@ -35,6 +36,7 @@ saved, and no cookies are set for this.
 
 For each visitor there is one record a day, holding:
 
+- The first page you opened that day, the page that linked you there and any utm campaign tags (nothing else after a `?` or `#`)
 - Which DevConsole site was visited, and the time of the first and last visit that day
 - Rough location from Cloudflare: continent, country, region and city, never an exact location or postal code
 - Browser, operating system, device type and preferred language
@@ -45,7 +47,7 @@ made and no record is saved, though the visit still adds to the total.
 
 ## Stored in your browser
 
-Favorites, collections, recently used tools, the visit count's visitor ID, saved API requests and environment variables, Coder AI history (the 20 newest chats, each for 7 days after its last message), settings and blog drafts. Clearing the site's data removes them.
+Favorites, collections, recently used tools, the visit count's visitor ID, saved API requests and environment variables, your diagram and the icons you add to it, your analytics choice, Coder AI history (the 20 newest chats, each for 7 days after its last message), settings and blog drafts. Clearing the site's data removes them.
 
 Anything saved there can be read by someone else using the same browser profile. Don't keep production credentials in environment variables on a shared computer.
 

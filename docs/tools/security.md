@@ -7,6 +7,7 @@
 - [Hash and HMAC Generator](#hash-and-hmac-generator)
 - [AES Text Encryption](#aes-text-encryption)
 - [SSL Certificate Decoder](#ssl-certificate-decoder)
+- [Certificate, CSR and Key Pair Generator](#certificate-csr-and-key-pair-generator)
 - [Basic Auth Header Generator](#basic-auth-header-generator)
 - [Password Generator](#password-generator)
 - [Password Strength Checker](#password-strength-checker)
@@ -72,6 +73,20 @@ You can get a site's certificate with `openssl s_client -connect example.com:443
 **Which name must match my domain?** Browsers use the Subject Alternative Names, not the common name. A wildcard such as `*.example.com` covers one level of subdomain.
 
 **How early should I renew?** Automate it if you can. Otherwise, renew a few weeks before the expiry date shown here.
+
+## Certificate, CSR and Key Pair Generator
+
+Make RSA or elliptic curve key pairs, self-signed certificates and certificate signing requests in your browser.
+
+**Open it:** https://www.devconsole.org/tools/certificate-generator
+
+A self-signed certificate is for local development and testing, and comes with its private and public key. A certificate signing request (CSR) is what you send to a certificate authority, while the private key stays with you. You can also make a key pair only.
+
+Keys can be RSA (2048, 3072 or 4096 bits) or elliptic curve (P-256, P-384 or P-521), written as PEM. Certificates and requests carry the host names and IP addresses you list as Subject Alternative Names. Everything is made with your browser's Web Crypto: nothing is uploaded or saved, and there is no share link. For production keys, prefer making them on the server that will use them.
+
+**Will browsers trust a self-signed certificate?** No, not until you add it to your operating system's or browser's trusted certificates.
+
+**Is the private key password protected?** No. You can add a passphrase with `openssl pkcs8 -topk8 -in private-key.pem -out private-key-encrypted.pem`.
 
 ## Basic Auth Header Generator
 
